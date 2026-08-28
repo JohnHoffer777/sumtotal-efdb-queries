@@ -1,0 +1,27 @@
+[
+  {
+    "name": "Schema tables",
+    "enabled": true,
+    "sql": "SELECT TOP 5 TABLE_SCHEMA, TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' ORDER BY TABLE_SCHEMA, TABLE_NAME;"
+  },
+  {
+    "name": "Person sample",
+    "enabled": true,
+    "sql": "SELECT TOP 5 PersonPK, PersonNumber, FirstName, LastName FROM Person ORDER BY PersonPK DESC;"
+  },
+  {
+    "name": "Activity sample",
+    "enabled": true,
+    "sql": "SELECT TOP 5 Activity_PK, Code, ActivityName, Active, LstUpd FROM TBL_TMX_ACTIVITY ORDER BY Activity_PK DESC;"
+  },
+  {
+    "name": "Attempt sample",
+    "enabled": true,
+    "sql": "SELECT TOP 5 Attempt_PK, EmpFK, ActivityFK, CompletionStatus, StartDt, EndDt, ActualLstUpd FROM TBL_TMX_ATTEMPT;"
+  },
+  {
+    "name": "Login sample",
+    "enabled": true,
+    "sql": "SELECT TOP 5 PersonFK, LogActionTM FROM CFR_USERLOGIN ORDER BY LogActionTM DESC;"
+  }
+]

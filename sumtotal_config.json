@@ -1,0 +1,146 @@
+{
+  "table_groups": {
+    "Core": [
+      "Person",
+      "PersonOptional1",
+      "PersonDomain",
+      "PERSONCOMMUNICATION",
+      "CFR_USERLOGIN",
+      "USERLOGINHISTORY",
+      "TBL_TMX_ACTIVITY",
+      "TBL_TMX_ATTEMPT",
+      "TBL_TMX_ACTCBT",
+      "TBL_NTF_OBJSETTINGS",
+      "Organization"
+    ],
+    "Analytics": [
+      "Analytics.DimActivity",
+      "Analytics.FactActivityAttempt",
+      "Analytics.DimEmployee",
+      "Analytics.FactActivityDueException"
+    ],
+    "OData": [
+      "Activity",
+      "Transcript",
+      "Registration",
+      "RegistrationTrack",
+      "RegTransaction",
+      "RegTransAssociation",
+      "UserRequiredActivity",
+      "Person",
+      "PersonJob",
+      "PersonOrganization",
+      "UserLogin",
+      "TaxNode",
+      "TaxItem",
+      "Dimension",
+      "DimensionValue",
+      "DeliveryMethod"
+    ],
+    "Supporting": [
+      "PERSONDOMAIN",
+      "ActivityLabel",
+      "ActivityLabelJoin",
+      "PersonOptional1"
+    ],
+    "MVP": [
+      "Person",
+      "PersonOptional1",
+      "TBL_TMX_ACTIVITY",
+      "TBL_TMX_ATTEMPT",
+      "Analytics.DimActivity",
+      "Analytics.FactActivityAttempt",
+      "Analytics.FactActivityDueException"
+    ]
+  },
+  "key_mappings": [
+    {
+      "label": "userId",
+      "maps_to": "Person.PersonNumber"
+    },
+    {
+      "label": "activityId",
+      "maps_to": "TBL_TMX_ACTIVITY.Activity_PK"
+    },
+    {
+      "label": "DimActivity.SourceID",
+      "maps_to": "TBL_TMX_ACTIVITY.Activity_PK"
+    }
+  ],
+  "join_templates": [
+    {
+      "name": "Person + Optional Profile",
+      "description": "Join person records to optional profile fields.",
+      "tables": [
+        "Person",
+        "PersonOptional1"
+      ],
+      "sql": "SELECT TOP 100\n    p.PersonPK,\n    p.PersonNumber,\n    p.FirstName,\n    p.LastName,\n    po.*\nFROM Person p\nLEFT JOIN PersonOptional1 po\n    ON po.PersonFK = p.PersonPK\nORDER BY p.PersonPK;"
+    },
+    {
+      "name": "Person + Domain",
+      "description": "See which domains a person belongs to.",
+      "tables": [
+        "Person",
+        "PersonDomain"
+      ],
+      "sql": "SELECT TOP 100\n    p.PersonPK,\n    p.PersonNumber,\n    p.FirstName,\n    p.LastName,\n    pd.*\nFROM Person p\nINNER JOIN PersonDomain pd\n    ON pd.PersonFK = p.PersonPK\nORDER BY p.PersonPK;"
+    },
+    {
+      "name": "Attempts + Activity",
+      "description": "Basic learner attempt and activity join.",
+      "tables": [
+        "TBL_TMX_ATTEMPT",
+        "TBL_TMX_ACTIVITY"
+      ],
+      "sql": "SELECT TOP 100\n    a.Attempt_PK,\n    a.Activity_FK,\n    act.Activity_PK,\n    act.Activity_ID,\n    act.ActivityName,\n    a.StatusCode,\n    a.CompletedDate\nFROM TBL_TMX_ATTEMPT a\nINNER JOIN TBL_TMX_ACTIVITY act\n    ON act.Activity_PK = a.Activity_FK\nORDER BY a.Attempt_PK DESC;"
+    },
+    {
+      "name": "Analytics Attempt Summary",
+      "description": "Reporting-friendly activity attempt view from analytics.",
+      "tables": [
+        "Analytics.FactActivityAttempt",
+        "Analytics.DimActivity",
+        "Analytics.DimEmployee"
+      ],
+      "sql": "SELECT TOP 100\n    faa.ActivityAttemptId,\n    da.ActivityName,\n    de.EmployeeNumber,\n    de.LastName,\n    de.FirstName,\n    faa.AttemptStatus,\n    faa.Score,\n    faa.CompletionDate\nFROM Analytics.FactActivityAttempt faa\nLEFT JOIN Analytics.DimActivity da\n    ON da.DimActivityId = faa.DimActivityId\nLEFT JOIN Analytics.DimEmployee de\n    ON de.DimEmployeeId = faa.DimEmployeeId\nORDER BY faa.ActivityAttemptId DESC;"
+    }
+  ],
+  "join_rules": [
+    {
+      "left_table": "Person",
+      "right_table": "PersonOptional1",
+      "join_type": "LEFT JOIN",
+      "condition": "{right}.PersonFK = {left}.PersonPK",
+      "description": "Optional profile fields for a person."
+    },
+    {
+      "left_table": "Person",
+      "right_table": "PersonDomain",
+      "join_type": "INNER JOIN",
+      "condition": "{right}.PersonFK = {left}.PersonPK",
+      "description": "Domain membership for a person."
+    },
+    {
+      "left_table": "TBL_TMX_ATTEMPT",
+      "right_table": "TBL_TMX_ACTIVITY",
+      "join_type": "INNER JOIN",
+      "condition": "{right}.Activity_PK = {left}.Activity_FK",
+      "description": "Join learner attempts back to activities."
+    },
+    {
+      "left_table": "Analytics.FactActivityAttempt",
+      "right_table": "Analytics.DimActivity",
+      "join_type": "LEFT JOIN",
+      "condition": "{right}.DimActivityId = {left}.DimActivityId",
+      "description": "Attach activity attributes to analytics attempts."
+    },
+    {
+      "left_table": "Analytics.FactActivityAttempt",
+      "right_table": "Analytics.DimEmployee",
+      "join_type": "LEFT JOIN",
+      "condition": "{right}.DimEmployeeId = {left}.DimEmployeeId",
+      "description": "Attach employee attributes to analytics attempts."
+    }
+  ]
+}

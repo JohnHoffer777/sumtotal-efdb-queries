@@ -1,0 +1,44 @@
+[
+  {
+    "name": "Person: Top 100",
+    "category": "Tables",
+    "description": "Quick browse of the Person table.",
+    "sql": "SELECT TOP 100 * FROM Person ORDER BY PersonPK;"
+  },
+  {
+    "name": "Schema: User Tables",
+    "category": "Admin",
+    "description": "List base tables in the current database.",
+    "sql": "SELECT TABLE_SCHEMA, TABLE_NAME FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_TYPE = 'BASE TABLE' ORDER BY TABLE_SCHEMA, TABLE_NAME;"
+  },
+  {
+    "name": "Schema: Foreign Keys",
+    "category": "Admin",
+    "description": "Helpful when deciding what joins to build next.",
+    "sql": "SELECT fk.name AS ForeignKeyName, OBJECT_SCHEMA_NAME(fk.parent_object_id) AS FromSchema, OBJECT_NAME(fk.parent_object_id) AS FromTable, c1.name AS FromColumn, OBJECT_SCHEMA_NAME(fk.referenced_object_id) AS ToSchema, OBJECT_NAME(fk.referenced_object_id) AS ToTable, c2.name AS ToColumn FROM sys.foreign_key_columns fkc INNER JOIN sys.foreign_keys fk ON fkc.constraint_object_id = fk.object_id INNER JOIN sys.columns c1 ON fkc.parent_object_id = c1.object_id AND fkc.parent_column_id = c1.column_id INNER JOIN sys.columns c2 ON fkc.referenced_object_id = c2.object_id AND fkc.referenced_column_id = c2.column_id ORDER BY FromSchema, FromTable, ForeignKeyName;"
+  },
+  {
+    "name": "Person: Count",
+    "category": "Tables",
+    "description": "Simple record count for Person.",
+    "sql": "SELECT COUNT(*) AS PersonCount FROM Person;"
+  },
+  {
+    "name": "Person + Optional Profile",
+    "category": "Joins",
+    "description": "Starter join between Person and PersonOptional1.",
+    "sql": "SELECT TOP 100 p.PersonPK, p.PersonNumber, p.FirstName, p.LastName, po.* FROM Person p LEFT JOIN PersonOptional1 po ON po.PersonFK = p.PersonPK ORDER BY p.PersonPK;"
+  },
+  {
+    "name": "Attempts + Activity",
+    "category": "Joins",
+    "description": "Starter join between attempts and activities.",
+    "sql": "SELECT TOP 100 a.Attempt_PK, a.Activity_FK, act.Activity_PK, act.Activity_ID, act.ActivityName, a.StatusCode, a.CompletedDate FROM TBL_TMX_ATTEMPT a INNER JOIN TBL_TMX_ACTIVITY act ON act.Activity_PK = a.Activity_FK ORDER BY a.Attempt_PK DESC;"
+  },
+  {
+    "name": "Analytics Attempt Summary",
+    "category": "Analytics",
+    "description": "Starter analytics join for activity attempts.",
+    "sql": "SELECT TOP 100 faa.ActivityAttemptId, da.ActivityName, de.EmployeeNumber, de.LastName, de.FirstName, faa.AttemptStatus, faa.Score, faa.CompletionDate FROM Analytics.FactActivityAttempt faa LEFT JOIN Analytics.DimActivity da ON da.DimActivityId = faa.DimActivityId LEFT JOIN Analytics.DimEmployee de ON de.DimEmployeeId = faa.DimEmployeeId ORDER BY faa.ActivityAttemptId DESC;"
+  }
+]

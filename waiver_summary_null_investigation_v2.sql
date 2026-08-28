@@ -1,0 +1,1 @@
+-- corrected transactional-source version; full query follows in subsequent patch

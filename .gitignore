@@ -1,0 +1,36 @@
+# Local credentials and environment
+.env
+*.env
+sumtotal_credentials.json
+*credentials*.json
+*secret*.txt
+
+# Python caches and virtual environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Generated analysis outputs and data extracts
+outputs/
+*.csv
+*.xlsx
+*.pptx
+*.png
+*.ndjson
+*.zip
+*.pdf
+*.log
+takeda_extraction_outputs/
+traffic_analysis_*/
+_tmp*/
+
+# Local source/reference files quarantined for PII review
+*-check*
+.local/
+
+# Local editor/build artifacts
+.vs/
+.vscode/
+*.tmp

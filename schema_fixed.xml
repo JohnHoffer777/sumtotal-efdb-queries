@@ -1,0 +1,1028 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schema xmlns="http://www.jaspersoft.com/2007/SL/XMLSchema" version="1.3">
+  <dataIslands>
+    <itemGroup id="JoinTree_1" label="JoinTree_1" resourceId="JoinTree_1"></itemGroup>
+    <itemGroup id="JoinTree_3" label="JoinTree_3" resourceId="JoinTree_3"></itemGroup>
+  </dataIslands>
+  <dataSources>
+    <jdbcDataSource id="RMDWDataSource">
+      <schemaMap>
+        <entry key="dbo">
+          <string>dbo</string>
+        </entry>
+        <entry key="defaultSchema">
+          <string></string>
+        </entry>
+      </schemaMap>
+    </jdbcDataSource>
+  </dataSources>
+  <itemGroups>
+    <itemGroup id="CFR_TMX_ACTAUDREQ" label="CFR_TMX_ACTAUDREQ" resourceId="JoinTree_1">
+      <items>
+        <item id="ActivityFK" label="ActivityFK" resourceId="JoinTree_1.CFR_TMX_ACTAUDREQ.ActivityFK"></item>
+        <item id="ArchivalDate" label="ArchivalDate" resourceId="JoinTree_1.CFR_TMX_ACTAUDREQ.ArchivalDate"></item>
+        <item id="AssignmentNotes" label="AssignmentNotes" resourceId="JoinTree_1.CFR_TMX_ACTAUDREQ.AssignmentNotes"></item>
+        <item id="AudienceFK" label="AudienceFK" resourceId="JoinTree_1.CFR_TMX_ACTAUDREQ.AudienceFK"></item>
+        <item id="CFR_Checksum" label="CFR_Checksum" resourceId="JoinTree_1.CFR_TMX_ACTAUDREQ.CFR_Checksum"></item>
+        <item id="CompletionCutoffDate" label="CompletionCutoffDate" resourceId="JoinTree_1.CFR_TMX_ACTAUDREQ.CompletionCutoffDate"></item>
+        <item id="DueDate" label="DueDate" resourceId="JoinTree_1.CFR_TMX_ACTAUDREQ.DueDate"></item>
+        <item id="DueDays" label="DueDays" resourceId="JoinTree_1.CFR_TMX_ACTAUDREQ.DueDays"></item>
+        <item id="DueRule" label="DueRule" resourceId="JoinTree_1.CFR_TMX_ACTAUDREQ.DueRule"></item>
+        <item id="IgnoreCompletion" label="IgnoreCompletion" resourceId="JoinTree_1.CFR_TMX_ACTAUDREQ.IgnoreCompletion"></item>
+        <item id="Lck" label="Lck" resourceId="JoinTree_1.CFR_TMX_ACTAUDREQ.Lck"></item>
+        <item id="LOGACTION" label="LOGACTION" resourceId="JoinTree_1.CFR_TMX_ACTAUDREQ.LOGACTION"></item>
+        <item id="LOGACTIONBY" label="LOGACTIONBY" resourceId="JoinTree_1.CFR_TMX_ACTAUDREQ.LOGACTIONBY"></item>
+        <item id="LOGACTIONTM" label="LOGACTIONTM" resourceId="JoinTree_1.CFR_TMX_ACTAUDREQ.LOGACTIONTM"></item>
+        <item id="LstUpd" label="LstUpd" resourceId="JoinTree_1.CFR_TMX_ACTAUDREQ.LstUpd"></item>
+        <item id="Notes" label="Notes" resourceId="JoinTree_1.CFR_TMX_ACTAUDREQ.Notes"></item>
+        <item id="OwnerFK" label="OwnerFK" resourceId="JoinTree_1.CFR_TMX_ACTAUDREQ.OwnerFK"></item>
+        <item id="PlanDate" label="PlanDate" resourceId="JoinTree_1.CFR_TMX_ACTAUDREQ.PlanDate"></item>
+        <item id="PrtyFK" label="PrtyFK" resourceId="JoinTree_1.CFR_TMX_ACTAUDREQ.PrtyFK"></item>
+        <item id="ReqInd" label="ReqInd" resourceId="JoinTree_1.CFR_TMX_ACTAUDREQ.ReqInd"></item>
+        <item id="RowVersionId" label="RowVersionId" resourceId="JoinTree_1.CFR_TMX_ACTAUDREQ.RowVersionId"></item>
+        <item id="StartDate" label="StartDate" resourceId="JoinTree_1.CFR_TMX_ACTAUDREQ.StartDate"></item>
+        <item id="StartDays" label="StartDays" resourceId="JoinTree_1.CFR_TMX_ACTAUDREQ.StartDays"></item>
+        <item id="StartDtTimeZoneFK" label="StartDtTimeZoneFK" resourceId="JoinTree_1.CFR_TMX_ACTAUDREQ.StartDtTimeZoneFK"></item>
+        <item id="StartRule" label="StartRule" resourceId="JoinTree_1.CFR_TMX_ACTAUDREQ.StartRule"></item>
+        <item id="Tbl_Pk" label="Tbl_Pk" resourceId="JoinTree_1.CFR_TMX_ACTAUDREQ.Tbl_Pk"></item>
+        <item id="TimeZoneFK" label="TimeZoneFK" resourceId="JoinTree_1.CFR_TMX_ACTAUDREQ.TimeZoneFK"></item>
+        <item id="TxnID" label="TxnID" resourceId="JoinTree_1.CFR_TMX_ACTAUDREQ.TxnID"></item>
+        <item id="UsrName" label="UsrName" resourceId="JoinTree_1.CFR_TMX_ACTAUDREQ.UsrName"></item>
+      </items>
+    </itemGroup>
+    <itemGroup id="PERSON" label="PERSON" resourceId="JoinTree_1">
+      <items>
+        <item id="Active_1" label="Active" resourceId="JoinTree_1.PERSON.Active"></item>
+        <item id="AgencySubElementCode" label="AgencySubElementCode" resourceId="JoinTree_1.PERSON.AgencySubElementCode"></item>
+        <item id="BirthDate" label="BirthDate" resourceId="JoinTree_1.PERSON.BirthDate"></item>
+        <item id="CFRChecksum" label="CFRChecksum" resourceId="JoinTree_1.PERSON.CFRChecksum"></item>
+        <item id="CompanyCd" label="CompanyCd" resourceId="JoinTree_1.PERSON.CompanyCd"></item>
+        <item id="CompanyName" label="CompanyName" resourceId="JoinTree_1.PERSON.CompanyName"></item>
+        <item id="CreatedBy" label="CreatedBy" resourceId="JoinTree_1.PERSON.CreatedBy"></item>
+        <item id="CreatedDate" label="CreatedDate" resourceId="JoinTree_1.PERSON.CreatedDate"></item>
+        <item id="CurrencyFK_1" label="CurrencyFK" resourceId="JoinTree_1.PERSON.CurrencyFK"></item>
+        <item id="Deleted" label="Deleted" resourceId="JoinTree_1.PERSON.Deleted"></item>
+        <item id="DSUChecksum" label="DSUChecksum" resourceId="JoinTree_1.PERSON.DSUChecksum"></item>
+        <item id="EndDate" label="EndDate" resourceId="JoinTree_1.PERSON.EndDate"></item>
+        <item id="EthnicityCode" label="EthnicityCode" resourceId="JoinTree_1.PERSON.EthnicityCode"></item>
+        <item id="FirstName" label="FirstName" resourceId="JoinTree_1.PERSON.FirstName"></item>
+        <item id="FirstNameNative" label="FirstNameNative" resourceId="JoinTree_1.PERSON.FirstNameNative"></item>
+        <item id="FriendlyName" label="FriendlyName" resourceId="JoinTree_1.PERSON.FriendlyName"></item>
+        <item id="FullName" label="FullName" resourceId="JoinTree_1.PERSON.FullName"></item>
+        <item id="GenderCode" label="GenderCode" resourceId="JoinTree_1.PERSON.GenderCode"></item>
+        <item id="GovtId" label="GovtId" resourceId="JoinTree_1.PERSON.GovtId"></item>
+        <item id="GuestAccount" label="GuestAccount" resourceId="JoinTree_1.PERSON.GuestAccount"></item>
+        <item id="ImagePath" label="ImagePath" resourceId="JoinTree_1.PERSON.ImagePath"></item>
+        <item id="InternalInd" label="InternalInd" resourceId="JoinTree_1.PERSON.InternalInd"></item>
+        <item id="iRowVersionID_2" label="iRowVersionID" resourceId="JoinTree_1.PERSON.iRowVersionID"></item>
+        <item id="LastName" label="LastName" resourceId="JoinTree_1.PERSON.LastName"></item>
+        <item id="LastNameNative" label="LastNameNative" resourceId="JoinTree_1.PERSON.LastNameNative"></item>
+        <item id="LastReviewDate" label="LastReviewDate" resourceId="JoinTree_1.PERSON.LastReviewDate"></item>
+        <item id="Lck_2" label="Lck" resourceId="JoinTree_1.PERSON.Lck"></item>
+        <item id="LocaleFK" label="LocaleFK" resourceId="JoinTree_1.PERSON.LocaleFK"></item>
+        <item id="MiddleName" label="MiddleName" resourceId="JoinTree_1.PERSON.MiddleName"></item>
+        <item id="ModifiedBy" label="ModifiedBy" resourceId="JoinTree_1.PERSON.ModifiedBy"></item>
+        <item id="ModifiedDate" label="ModifiedDate" resourceId="JoinTree_1.PERSON.ModifiedDate"></item>
+        <item id="NoteText" label="NoteText" resourceId="JoinTree_1.PERSON.NoteText"></item>
+        <item id="nRowVersionID_2" label="nRowVersionID" resourceId="JoinTree_1.PERSON.nRowVersionID"></item>
+        <item id="PersonDescription" label="PersonDescription" resourceId="JoinTree_1.PERSON.PersonDescription"></item>
+        <item id="PersonGuid" label="PersonGuid" resourceId="JoinTree_1.PERSON.PersonGuid"></item>
+        <item id="PersonNumber" label="PersonNumber" resourceId="JoinTree_1.PERSON.PersonNumber"></item>
+        <item id="PersonPK" label="PersonPK" resourceId="JoinTree_1.PERSON.PersonPK"></item>
+        <item id="PrefixCode" label="PrefixCode" resourceId="JoinTree_1.PERSON.PrefixCode"></item>
+        <item id="PrefixText" label="PrefixText" resourceId="JoinTree_1.PERSON.PrefixText"></item>
+        <item id="PublishCalendar" label="PublishCalendar" resourceId="JoinTree_1.PERSON.PublishCalendar"></item>
+        <item id="RowVersionId_3" label="RowVersionId" resourceId="JoinTree_1.PERSON.RowVersionId"></item>
+        <item id="SearchKey" label="SearchKey" resourceId="JoinTree_1.PERSON.SearchKey"></item>
+        <item id="SelfAccount" label="SelfAccount" resourceId="JoinTree_1.PERSON.SelfAccount"></item>
+        <item id="StartDate_1" label="StartDate" resourceId="JoinTree_1.PERSON.StartDate"></item>
+        <item id="StatusCode" label="StatusCode" resourceId="JoinTree_1.PERSON.StatusCode"></item>
+        <item id="SuffixCode" label="SuffixCode" resourceId="JoinTree_1.PERSON.SuffixCode"></item>
+        <item id="SuffixText" label="SuffixText" resourceId="JoinTree_1.PERSON.SuffixText"></item>
+        <item id="TimeZoneFK_1" label="TimeZoneFK" resourceId="JoinTree_1.PERSON.TimeZoneFK"></item>
+        <item id="TypeCode" label="TypeCode" resourceId="JoinTree_1.PERSON.TypeCode"></item>
+        <item id="URL_1" label="URL" resourceId="JoinTree_1.PERSON.URL"></item>
+        <item id="WFMUser" label="WFMUser" resourceId="JoinTree_1.PERSON.WFMUser"></item>
+      </items>
+    </itemGroup>
+    <itemGroup id="TBL_TMX_ACTIVITY" label="TBL_TMX_ACTIVITY" resourceId="JoinTree_1">
+      <items>
+        <item id="Active" label="Active" resourceId="JoinTree_1.TBL_TMX_ACTIVITY.Active"></item>
+        <item id="Activity_PK" label="Activity_PK" resourceId="JoinTree_1.TBL_TMX_ACTIVITY.Activity_PK"></item>
+        <item id="ActivityDesc" label="ActivityDesc" resourceId="JoinTree_1.TBL_TMX_ACTIVITY.ActivityDesc"></item>
+        <item id="ActivityDescFmt" label="ActivityDescFmt" resourceId="JoinTree_1.TBL_TMX_ACTIVITY.ActivityDescFmt"></item>
+        <item id="ActivityLabelFK" label="ActivityLabelFK" resourceId="JoinTree_1.TBL_TMX_ACTIVITY.ActivityLabelFK"></item>
+        <item id="ActivityName" label="ActivityName" resourceId="JoinTree_1.TBL_TMX_ACTIVITY.ActivityName"></item>
+        <item id="ActToComplete" label="ActToComplete" resourceId="JoinTree_1.TBL_TMX_ACTIVITY.ActToComplete"></item>
+        <item id="AutoCompletionStatus" label="AutoCompletionStatus" resourceId="JoinTree_1.TBL_TMX_ACTIVITY.AutoCompletionStatus"></item>
+        <item id="CALCCOMPCHANGE" label="CALCCOMPCHANGE" resourceId="JoinTree_1.TBL_TMX_ACTIVITY.CALCCOMPCHANGE"></item>
+        <item id="Can_InstAdmin_Sign" label="Can_InstAdmin_Sign" resourceId="JoinTree_1.TBL_TMX_ACTIVITY.Can_InstAdmin_Sign"></item>
+        <item id="Can_Learner_Sign" label="Can_Learner_Sign" resourceId="JoinTree_1.TBL_TMX_ACTIVITY.Can_Learner_Sign"></item>
+        <item id="Can_Manager_Sign" label="Can_Manager_Sign" resourceId="JoinTree_1.TBL_TMX_ACTIVITY.Can_Manager_Sign"></item>
+        <item id="CanBeCopied" label="CanBeCopied" resourceId="JoinTree_1.TBL_TMX_ACTIVITY.CanBeCopied"></item>
+        <item id="CanBeFul" label="CanBeFul" resourceId="JoinTree_1.TBL_TMX_ACTIVITY.CanBeFul"></item>
+        <item id="CanBeSubscr" label="CanBeSubscr" resourceId="JoinTree_1.TBL_TMX_ACTIVITY.CanBeSubscr"></item>
+        <item id="Cancelled" label="Cancelled" resourceId="JoinTree_1.TBL_TMX_ACTIVITY.Cancelled"></item>
+        <item id="CanExpressInterest" label="CanExpressInterest" resourceId="JoinTree_1.TBL_TMX_ACTIVITY.CanExpressInterest"></item>
+        <item id="CanSendEIOfferedByNotice" label="CanSendEIOfferedByNotice" resourceId="JoinTree_1.TBL_TMX_ACTIVITY.CanSendEIOfferedByNotice"></item>
+        <item id="canViewPrintCert" label="canViewPrintCert" resourceId="JoinTree_1.TBL_TMX_ACTIVITY.canViewPrintCert"></item>
+        <item id="CBTLaunchMtdFK" label="CBTLaunchMtdFK" resourceId="JoinTree_1.TBL_TMX_ACTIVITY.CBTLaunchMtdFK"></item>
+        <item id="CCenter" label="CCenter" resourceId="JoinTree_1.TBL_TMX_ACTIVITY.CCenter"></item>
+        <item id="CFR_Checksum_1" label="CFR_Checksum" resourceId="JoinTree_1.TBL_TMX_ACTIVITY.CFR_Checksum"></item>
+        <item id="CFR_Lck" label="CFR_Lck" resourceId="JoinTree_1.TBL_TMX_ACTIVITY.CFR_Lck"></item>
+        <item id="Code" label="Code" resourceId="JoinTree_1.TBL_TMX_ACTIVITY.Code"></item>
+        <item id="Contact" label="Contact" resourceId="JoinTree_1.TBL_TMX_ACTIVITY.Contact"></item>
+        <item id="ContributeRollupInd" label="ContributeRollupInd" resourceId="JoinTree_1.TBL_TMX_ACTIVITY.ContributeRollupInd"></item>
+        <item id="CopyOriginalActivity" label="CopyOriginalActivity" resourceId="JoinTree_1.TBL_TMX_ACTIVITY.CopyOriginalActivity"></item>
+        <item id="CostBase" label="CostBase" resourceId="JoinTree_1.TBL_TMX_ACTIVITY.CostBase"></item>
+        <item id="CostCncl" label="CostCncl" resourceId="JoinTree_1.TBL_TMX_ACTIVITY.CostCncl"></item>
+        <item id="CostLateCncl" label="CostLateCncl" resourceId="JoinTree_1.TBL_TMX_ACTIVITY.CostLateCncl"></item>
+        <item id="CostNoShow" label="CostNoShow" resourceId="JoinTree_1.TBL_TMX_ACTIVITY.CostNoShow"></item>
+        <item id="CreationDt" label="CreationDt" resourceId="JoinTree_1.TBL_TMX_ACTIVITY.CreationDt"></item>
+        <item id="CurrencyFK" label="CurrencyFK" resourceId="JoinTree_1.TBL_TMX_ACTIVITY.CurrencyFK"></item>
+        <item id="DaystoAutoComplete" label="DaystoAutoComplete" resourceId="JoinTree_1.TBL_TMX_ACTIVITY.DaystoAutoComplete"></item>
+        <item id="DefApprEmpFK" label="DefApprEmpFK" resourceId="JoinTree_1.TBL_TMX_ACTIVITY.DefApprEmpFK"></item>
+        <item id="DefFacFK" label="DefFacFK" resourceId="JoinTree_1.TBL_TMX_ACTIVITY.DefFacFK"></item>
+        <item id="eComReqd" label="eComReqd" resourceId="JoinTree_1.TBL_TMX_ACTIVITY.eComReqd"></item>
+        <item id="EmpNotes" label="EmpNotes" resourceId="JoinTree_1.TBL_TMX_ACTIVITY.EmpNotes"></item>
+        <item id="EmpNotesFmt" label="EmpNotesFmt" resourceId="JoinTree_1.TBL_TMX_ACTIVITY.EmpNotesFmt"></item>
+        <item id="EnableLockDown" label="EnableLockDown" resourceId="JoinTree_1.TBL_TMX_ACTIVITY.EnableLockDown"></item>
+        <item id="EndDt" label="EndDt" resourceId="JoinTree_1.TBL_TMX_ACTIVITY.EndDt"></item>
+        <item id="EstCrdHrs" label="EstCrdHrs" resourceId="JoinTree_1.TBL_TMX_ACTIVITY.EstCrdHrs"></item>
+        <item id="EstDur" label="EstDur" resourceId="JoinTree_1.TBL_TMX_ACTIVITY.EstDur"></item>
+        <item id="FromRosterLockDt" label="FromRosterLockDt" resourceId="JoinTree_1.TBL_TMX_ACTIVITY.FromRosterLockDt"></item>
+        <item id="HdnFrmTranscript" label="HdnFrmTranscript" resourceId="JoinTree_1.TBL_TMX_ACTIVITY.HdnFrmTranscript"></item>
+        <item id="Hidden" label="Hidden" resourceId="JoinTree_1.TBL_TMX_ACTIVITY.Hidden"></item>
+        <item id="InstrNotes" label="InstrNotes" resourceId="JoinTree_1.TBL_TMX_ACTIVITY.InstrNotes"></item>
+        <item id="InstrNotesFmt" label="InstrNotesFmt" resourceId="JoinTree_1.TBL_TMX_ACTIVITY.InstrNotesFmt"></item>
+        <item id="iRowVersionID_1" label="iRowVersionID" resourceId="JoinTree_1.TBL_TMX_ACTIVITY.iRowVersionID"></item>
+        <item id="isAutoComplete" label="isAutoComplete" resourceId="JoinTree_1.TBL_TMX_ACTIVITY.isAutoComplete"></item>
+        <item id="IsDeleted" label="IsDeleted" resourceId="JoinTree_1.TBL_TMX_ACTIVITY.IsDeleted"></item>
+        <item id="Lck_1" label="Lck" resourceId="JoinTree_1.TBL_TMX_ACTIVITY.Lck"></item>
+        <item id="LevelVal" label="LevelVal" resourceId="JoinTree_1.TBL_TMX_ACTIVITY.LevelVal"></item>
+        <item id="LockDownType" label="LockDownType" resourceId="JoinTree_1.TBL_TMX_ACTIVITY.LockDownType"></item>
+        <item id="LstUpd_1" label="LstUpd" resourceId="JoinTree_1.TBL_TMX_ACTIVITY.LstUpd"></item>
+        <item id="MaxAttempts" label="MaxAttempts" resourceId="JoinTree_1.TBL_TMX_ACTIVITY.MaxAttempts"></item>
+        <item id="MaxAttemptsPerParent" label="MaxAttemptsPerParent" resourceId="JoinTree_1.TBL_TMX_ACTIVITY.MaxAttemptsPerParent"></item>
+        <item id="MaxCapacity" label="MaxCapacity" resourceId="JoinTree_1.TBL_TMX_ACTIVITY.MaxCapacity"></item>
+        <item id="Media_FK" label="Media_FK" resourceId="JoinTree_1.TBL_TMX_ACTIVITY.Media_FK"></item>
+        <item id="MinCapacity" label="MinCapacity" resourceId="JoinTree_1.TBL_TMX_ACTIVITY.MinCapacity"></item>
+        <item id="MinPctGrd" label="MinPctGrd" resourceId="JoinTree_1.TBL_TMX_ACTIVITY.MinPctGrd"></item>
+        <item id="NoRegReqd" label="NoRegReqd" resourceId="JoinTree_1.TBL_TMX_ACTIVITY.NoRegReqd"></item>
+        <item id="nRowVersionID_1" label="nRowVersionID" resourceId="JoinTree_1.TBL_TMX_ACTIVITY.nRowVersionID"></item>
+        <item id="OpenForReg" label="OpenForReg" resourceId="JoinTree_1.TBL_TMX_ACTIVITY.OpenForReg"></item>
+        <item id="Ordinal" label="Ordinal" resourceId="JoinTree_1.TBL_TMX_ACTIVITY.Ordinal"></item>
+        <item id="OriginalActivityName" label="OriginalActivityName" resourceId="JoinTree_1.TBL_TMX_ACTIVITY.OriginalActivityName"></item>
+        <item id="OriginalPK" label="OriginalPK" resourceId="JoinTree_1.TBL_TMX_ACTIVITY.OriginalPK"></item>
+        <item id="OwnerEmpFK" label="OwnerEmpFK" resourceId="JoinTree_1.TBL_TMX_ACTIVITY.OwnerEmpFK"></item>
+        <item id="PayTermFK" label="PayTermFK" resourceId="JoinTree_1.TBL_TMX_ACTIVITY.PayTermFK"></item>
+        <item id="PickRule" label="PickRule" resourceId="JoinTree_1.TBL_TMX_ACTIVITY.PickRule"></item>
+        <item id="PickRuleType" label="PickRuleType" resourceId="JoinTree_1.TBL_TMX_ACTIVITY.PickRuleType"></item>
+        <item id="Private" label="Private" resourceId="JoinTree_1.TBL_TMX_ACTIVITY.Private"></item>
+        <item id="PrntActFK" label="PrntActFK" resourceId="JoinTree_1.TBL_TMX_ACTIVITY.PrntActFK"></item>
+        <item id="RecordSession" label="RecordSession" resourceId="JoinTree_1.TBL_TMX_ACTIVITY.RecordSession"></item>
+        <item id="ReferenceActFK" label="ReferenceActFK" resourceId="JoinTree_1.TBL_TMX_ACTIVITY.ReferenceActFK"></item>
+        <item id="RegCnclDeadlineDt" label="RegCnclDeadlineDt" resourceId="JoinTree_1.TBL_TMX_ACTIVITY.RegCnclDeadlineDt"></item>
+        <item id="RegDeadlineDt" label="RegDeadlineDt" resourceId="JoinTree_1.TBL_TMX_ACTIVITY.RegDeadlineDt"></item>
+        <item id="RegInst" label="RegInst" resourceId="JoinTree_1.TBL_TMX_ACTIVITY.RegInst"></item>
+        <item id="RegInstFmt" label="RegInstFmt" resourceId="JoinTree_1.TBL_TMX_ACTIVITY.RegInstFmt"></item>
+        <item id="ReqAppr" label="ReqAppr" resourceId="JoinTree_1.TBL_TMX_ACTIVITY.ReqAppr"></item>
+        <item id="ReqPersonnel" label="ReqPersonnel" resourceId="JoinTree_1.TBL_TMX_ACTIVITY.ReqPersonnel"></item>
+        <item id="RequiredInd" label="RequiredInd" resourceId="JoinTree_1.TBL_TMX_ACTIVITY.RequiredInd"></item>
+        <item id="Reserved" label="Reserved" resourceId="JoinTree_1.TBL_TMX_ACTIVITY.Reserved"></item>
+        <item id="Restricted" label="Restricted" resourceId="JoinTree_1.TBL_TMX_ACTIVITY.Restricted"></item>
+        <item id="RollUpFromFul" label="RollUpFromFul" resourceId="JoinTree_1.TBL_TMX_ACTIVITY.RollUpFromFul"></item>
+        <item id="RootActivityFK" label="RootActivityFK" resourceId="JoinTree_1.TBL_TMX_ACTIVITY.RootActivityFK"></item>
+        <item id="RosterLockDownDate" label="RosterLockDownDate" resourceId="JoinTree_1.TBL_TMX_ACTIVITY.RosterLockDownDate"></item>
+        <item id="RowVersionId_2" label="RowVersionId" resourceId="JoinTree_1.TBL_TMX_ACTIVITY.RowVersionId"></item>
+        <item id="SendActCompleteNTF" label="SendActCompleteNTF" resourceId="JoinTree_1.TBL_TMX_ACTIVITY.SendActCompleteNTF"></item>
+        <item id="SendActRegNTF" label="SendActRegNTF" resourceId="JoinTree_1.TBL_TMX_ACTIVITY.SendActRegNTF"></item>
+        <item id="SendActReminderNTF" label="SendActReminderNTF" resourceId="JoinTree_1.TBL_TMX_ACTIVITY.SendActReminderNTF"></item>
+        <item id="StartDt" label="StartDt" resourceId="JoinTree_1.TBL_TMX_ACTIVITY.StartDt"></item>
+        <item id="StickyAudienceInd" label="StickyAudienceInd" resourceId="JoinTree_1.TBL_TMX_ACTIVITY.StickyAudienceInd"></item>
+        <item id="TimezoneFK" label="TimezoneFK" resourceId="JoinTree_1.TBL_TMX_ACTIVITY.TimezoneFK"></item>
+        <item id="ToStagingDt" label="ToStagingDt" resourceId="JoinTree_1.TBL_TMX_ACTIVITY.ToStagingDt"></item>
+        <item id="TrainingCompleted" label="TrainingCompleted" resourceId="JoinTree_1.TBL_TMX_ACTIVITY.TrainingCompleted"></item>
+        <item id="TriggerOffset" label="TriggerOffset" resourceId="JoinTree_1.TBL_TMX_ACTIVITY.TriggerOffset"></item>
+        <item id="URL" label="URL" resourceId="JoinTree_1.TBL_TMX_ACTIVITY.URL"></item>
+        <item id="UseForConflictCheck" label="UseForConflictCheck" resourceId="JoinTree_1.TBL_TMX_ACTIVITY.UseForConflictCheck"></item>
+        <item id="UseType" label="UseType" resourceId="JoinTree_1.TBL_TMX_ACTIVITY.UseType"></item>
+        <item id="UsrName_1" label="UsrName" resourceId="JoinTree_1.TBL_TMX_ACTIVITY.UsrName"></item>
+      </items>
+    </itemGroup>
+    <itemGroup id="TBL_TMX_AUDIENCE" label="TBL_TMX_AUDIENCE" resourceId="JoinTree_1">
+      <items>
+        <item id="Aud_ActiveInd" label="Aud_ActiveInd" resourceId="JoinTree_1.TBL_TMX_AUDIENCE.Aud_ActiveInd"></item>
+        <item id="Aud_Code" label="Aud_Code" resourceId="JoinTree_1.TBL_TMX_AUDIENCE.Aud_Code"></item>
+        <item id="Aud_Desc" label="Aud_Desc" resourceId="JoinTree_1.TBL_TMX_AUDIENCE.Aud_Desc"></item>
+        <item id="Aud_EmpFK" label="Aud_EmpFK" resourceId="JoinTree_1.TBL_TMX_AUDIENCE.Aud_EmpFK"></item>
+        <item id="Aud_ForReporting" label="Aud_ForReporting" resourceId="JoinTree_1.TBL_TMX_AUDIENCE.Aud_ForReporting"></item>
+        <item id="Aud_IsArchived" label="Aud_IsArchived" resourceId="JoinTree_1.TBL_TMX_AUDIENCE.Aud_IsArchived"></item>
+        <item id="Aud_Lck" label="Aud_Lck" resourceId="JoinTree_1.TBL_TMX_AUDIENCE.Aud_Lck"></item>
+        <item id="Aud_LstUpd" label="Aud_LstUpd" resourceId="JoinTree_1.TBL_TMX_AUDIENCE.Aud_LstUpd"></item>
+        <item id="Aud_Name" label="Aud_Name" resourceId="JoinTree_1.TBL_TMX_AUDIENCE.Aud_Name"></item>
+        <item id="Aud_PK" label="Aud_PK" resourceId="JoinTree_1.TBL_TMX_AUDIENCE.Aud_PK"></item>
+        <item id="Aud_UsrName" label="Aud_UsrName" resourceId="JoinTree_1.TBL_TMX_AUDIENCE.Aud_UsrName"></item>
+        <item id="AudienceType" label="AudienceType" resourceId="JoinTree_1.TBL_TMX_AUDIENCE.AudienceType"></item>
+        <item id="iRowVersionID" label="iRowVersionID" resourceId="JoinTree_1.TBL_TMX_AUDIENCE.iRowVersionID"></item>
+        <item id="nRowVersionID" label="nRowVersionID" resourceId="JoinTree_1.TBL_TMX_AUDIENCE.nRowVersionID"></item>
+        <item id="RowVersionId_1" label="RowVersionId" resourceId="JoinTree_1.TBL_TMX_AUDIENCE.RowVersionId"></item>
+      </items>
+    </itemGroup>
+    <itemGroup id="CFR_TMX_RULESETAUD" label="CFR_TMX_RULESETAUD" resourceId="JoinTree_3">
+      <items>
+        <item id="LOGACTION" label="RuleSetAud LOGACTION" resourceId="JoinTree_3.CFR_TMX_RULESETAUD.LOGACTION"></item>
+        <item id="LOGACTIONBY" label="RuleSetAud LOGACTIONBY" resourceId="JoinTree_3.CFR_TMX_RULESETAUD.LOGACTIONBY"></item>
+        <item id="LOGACTIONTM" label="RuleSetAud LOGACTIONTM" resourceId="JoinTree_3.CFR_TMX_RULESETAUD.LOGACTIONTM"></item>
+        <item id="RowVersionId" label="RuleSetAud RowVersionId" resourceId="JoinTree_3.CFR_TMX_RULESETAUD.RowVersionId"></item>
+        <item id="RuleSetAudience_AudienceFK" label="RuleSetAud AudienceFK" resourceId="JoinTree_3.CFR_TMX_RULESETAUD.RuleSetAudience_AudienceFK"></item>
+        <item id="RuleSetAudience_Lck" label="RuleSetAud Lck" resourceId="JoinTree_3.CFR_TMX_RULESETAUD.RuleSetAudience_Lck"></item>
+        <item id="RuleSetAudience_LstUpd" label="RuleSetAud LstUpd" resourceId="JoinTree_3.CFR_TMX_RULESETAUD.RuleSetAudience_LstUpd"></item>
+        <item id="RuleSetAudience_RuleSetFK" label="RuleSetAud RuleSetFK" resourceId="JoinTree_3.CFR_TMX_RULESETAUD.RuleSetAudience_RuleSetFK"></item>
+        <item id="RuleSetAudience_UsrName" label="RuleSetAud UsrName" resourceId="JoinTree_3.CFR_TMX_RULESETAUD.RuleSetAudience_UsrName"></item>
+        <item id="Tbl_Pk" label="RuleSetAud Tbl_Pk" resourceId="JoinTree_3.CFR_TMX_RULESETAUD.Tbl_Pk"></item>
+        <item id="TxnID" label="RuleSetAud TxnID" resourceId="JoinTree_3.CFR_TMX_RULESETAUD.TxnID"></item>
+      </items>
+    </itemGroup>
+    <itemGroup id="TBL_TMX_AUDIENCE_1" label="TBL_TMX_AUDIENCE_1" resourceId="JoinTree_3">
+      <items>
+        <item id="Aud_ActiveInd" label="Audience2 Aud_ActiveInd" resourceId="JoinTree_3.TBL_TMX_AUDIENCE_1.Aud_ActiveInd"></item>
+        <item id="Aud_Code" label="Audience2 Aud_Code" resourceId="JoinTree_3.TBL_TMX_AUDIENCE_1.Aud_Code"></item>
+        <item id="Aud_Desc" label="Audience2 Aud_Desc" resourceId="JoinTree_3.TBL_TMX_AUDIENCE_1.Aud_Desc"></item>
+        <item id="Aud_EmpFK" label="Audience2 Aud_EmpFK" resourceId="JoinTree_3.TBL_TMX_AUDIENCE_1.Aud_EmpFK"></item>
+        <item id="Aud_ForReporting" label="Audience2 Aud_ForReporting" resourceId="JoinTree_3.TBL_TMX_AUDIENCE_1.Aud_ForReporting"></item>
+        <item id="Aud_IsArchived" label="Audience2 Aud_IsArchived" resourceId="JoinTree_3.TBL_TMX_AUDIENCE_1.Aud_IsArchived"></item>
+        <item id="Aud_Lck" label="Audience2 Aud_Lck" resourceId="JoinTree_3.TBL_TMX_AUDIENCE_1.Aud_Lck"></item>
+        <item id="Aud_LstUpd" label="Audience2 Aud_LstUpd" resourceId="JoinTree_3.TBL_TMX_AUDIENCE_1.Aud_LstUpd"></item>
+        <item id="Aud_Name" label="Audience2 Aud_Name" resourceId="JoinTree_3.TBL_TMX_AUDIENCE_1.Aud_Name"></item>
+        <item id="Aud_PK" label="Audience2 Aud_PK" resourceId="JoinTree_3.TBL_TMX_AUDIENCE_1.Aud_PK"></item>
+        <item id="Aud_UsrName" label="Audience2 Aud_UsrName" resourceId="JoinTree_3.TBL_TMX_AUDIENCE_1.Aud_UsrName"></item>
+        <item id="AudienceType" label="Audience2 AudienceType" resourceId="JoinTree_3.TBL_TMX_AUDIENCE_1.AudienceType"></item>
+        <item id="iRowVersionID" label="Audience2 iRowVersionID" resourceId="JoinTree_3.TBL_TMX_AUDIENCE_1.iRowVersionID"></item>
+        <item id="nRowVersionID" label="Audience2 nRowVersionID" resourceId="JoinTree_3.TBL_TMX_AUDIENCE_1.nRowVersionID"></item>
+        <item id="RowVersionId_1" label="Audience2 RowVersionId" resourceId="JoinTree_3.TBL_TMX_AUDIENCE_1.RowVersionId"></item>
+      </items>
+    </itemGroup>
+    <itemGroup id="CFR_TMX_RULESETRULE" label="CFR_TMX_RULESETRULE" resourceId="JoinTree_3">
+      <items>
+        <item id="LOGACTION_1" label="RuleSetRule LOGACTION" resourceId="JoinTree_3.CFR_TMX_RULESETRULE.LOGACTION"></item>
+        <item id="LOGACTIONBY_1" label="RuleSetRule LOGACTIONBY" resourceId="JoinTree_3.CFR_TMX_RULESETRULE.LOGACTIONBY"></item>
+        <item id="LOGACTIONTM_1" label="RuleSetRule LOGACTIONTM" resourceId="JoinTree_3.CFR_TMX_RULESETRULE.LOGACTIONTM"></item>
+        <item id="RowVersionId_2" label="RuleSetRule RowVersionId" resourceId="JoinTree_3.CFR_TMX_RULESETRULE.RowVersionId"></item>
+        <item id="RuleSetRule_Lck" label="RuleSetRule_Lck" resourceId="JoinTree_3.CFR_TMX_RULESETRULE.RuleSetRule_Lck"></item>
+        <item id="RuleSetRule_LstUpd" label="RuleSetRule_LstUpd" resourceId="JoinTree_3.CFR_TMX_RULESETRULE.RuleSetRule_LstUpd"></item>
+        <item id="RuleSetRule_RuleFK" label="RuleSetRule_RuleFK" resourceId="JoinTree_3.CFR_TMX_RULESETRULE.RuleSetRule_RuleFK"></item>
+        <item id="RuleSetRule_RuleSetFK" label="RuleSetRule_RuleSetFK" resourceId="JoinTree_3.CFR_TMX_RULESETRULE.RuleSetRule_RuleSetFK"></item>
+        <item id="RuleSetRule_UsrName" label="RuleSetRule_UsrName" resourceId="JoinTree_3.CFR_TMX_RULESETRULE.RuleSetRule_UsrName"></item>
+        <item id="Tbl_Pk_1" label="RuleSetRule Tbl_Pk" resourceId="JoinTree_3.CFR_TMX_RULESETRULE.Tbl_Pk"></item>
+        <item id="TxnID_1" label="RuleSetRule TxnID" resourceId="JoinTree_3.CFR_TMX_RULESETRULE.TxnID"></item>
+      </items>
+    </itemGroup>
+    <itemGroup id="TBL_TMX_RULE" label="TBL_TMX_RULE" resourceId="JoinTree_3">
+      <items>
+        <item id="RowVersionId_3" label="Rule RowVersionId" resourceId="JoinTree_3.TBL_TMX_RULE.RowVersionId"></item>
+        <item id="Rule_Lck" label="Rule_Lck" resourceId="JoinTree_3.TBL_TMX_RULE.Rule_Lck"></item>
+        <item id="Rule_LstUpd" label="Rule_LstUpd" resourceId="JoinTree_3.TBL_TMX_RULE.Rule_LstUpd"></item>
+        <item id="Rule_Name" label="Rule_Name" resourceId="JoinTree_3.TBL_TMX_RULE.Rule_Name"></item>
+        <item id="Rule_ObjCount" label="Rule_ObjCount" resourceId="JoinTree_3.TBL_TMX_RULE.Rule_ObjCount"></item>
+        <item id="Rule_PK" label="Rule_PK" resourceId="JoinTree_3.TBL_TMX_RULE.Rule_PK"></item>
+        <item id="Rule_RuleDefFK" label="Rule_RuleDefFK" resourceId="JoinTree_3.TBL_TMX_RULE.Rule_RuleDefFK"></item>
+        <item id="Rule_UsrCount" label="Rule_UsrCount" resourceId="JoinTree_3.TBL_TMX_RULE.Rule_UsrCount"></item>
+        <item id="Rule_UsrName" label="Rule_UsrName" resourceId="JoinTree_3.TBL_TMX_RULE.Rule_UsrName"></item>
+      </items>
+    </itemGroup>
+  </itemGroups>
+  <resources>
+    <jdbcTable id="CFR_TMX_ACTAUDREQ" datasourceId="RMDWDataSource" datasourceTableName="CFR_TMX_ACTAUDREQ" schemaAlias="dbo">
+      <fieldList>
+        <field id="Tbl_Pk" type="java.lang.Integer"></field>
+        <field id="LOGACTION" type="java.lang.String"></field>
+        <field id="LOGACTIONBY" type="java.lang.String"></field>
+        <field id="LOGACTIONTM" type="java.sql.Timestamp"></field>
+        <field id="TxnID" type="java.lang.Integer"></field>
+        <field id="ActivityFK" type="java.lang.Integer"></field>
+        <field id="AudienceFK" type="java.lang.Integer"></field>
+        <field id="PrtyFK" type="java.lang.Integer"></field>
+        <field id="DueRule" type="java.lang.Integer"></field>
+        <field id="DueDate" type="java.sql.Timestamp"></field>
+        <field id="DueDays" type="java.lang.Integer"></field>
+        <field id="PlanDate" type="java.sql.Timestamp"></field>
+        <field id="ReqInd" type="java.lang.Integer"></field>
+        <field id="Notes" type="java.lang.String"></field>
+        <field id="AssignmentNotes" type="java.lang.String"></field>
+        <field id="CFR_Checksum" type="java.lang.Integer"></field>
+        <field id="LstUpd" type="java.sql.Timestamp"></field>
+        <field id="UsrName" type="java.lang.String"></field>
+        <field id="Lck" type="java.lang.Integer"></field>
+        <field id="OwnerFK" type="java.lang.Integer"></field>
+        <field id="TimeZoneFK" type="java.lang.Integer"></field>
+        <field id="RowVersionId" type="java.sql.Timestamp"></field>
+        <field id="StartRule" type="java.lang.Integer"></field>
+        <field id="StartDate" type="java.sql.Timestamp"></field>
+        <field id="StartDays" type="java.lang.Integer"></field>
+        <field id="StartDtTimeZoneFK" type="java.lang.Integer"></field>
+        <field id="IgnoreCompletion" type="java.lang.Boolean"></field>
+        <field id="CompletionCutoffDate" type="java.sql.Timestamp"></field>
+        <field id="ArchivalDate" type="java.sql.Timestamp"></field>
+      </fieldList>
+    </jdbcTable>
+    <jdbcTable id="TBL_TMX_AUDIENCE" datasourceId="RMDWDataSource" datasourceTableName="TBL_TMX_AUDIENCE" schemaAlias="dbo">
+      <fieldList>
+        <field id="Aud_PK" type="java.lang.Integer"></field>
+        <field id="Aud_Name" type="java.lang.String"></field>
+        <field id="Aud_Desc" type="java.lang.String"></field>
+        <field id="Aud_ActiveInd" type="java.lang.Integer"></field>
+        <field id="Aud_EmpFK" type="java.lang.Integer"></field>
+        <field id="Aud_LstUpd" type="java.sql.Timestamp"></field>
+        <field id="Aud_UsrName" type="java.lang.String"></field>
+        <field id="Aud_Lck" type="java.lang.Integer"></field>
+        <field id="Aud_IsArchived" type="java.lang.Integer"></field>
+        <field id="RowVersionId" type="java.sql.Timestamp"></field>
+        <field id="AudienceType" type="java.lang.Short"></field>
+        <field id="Aud_Code" type="java.lang.String"></field>
+        <field id="Aud_ForReporting" type="java.lang.Integer"></field>
+        <field id="nRowVersionID" type="java.math.BigDecimal"></field>
+        <field id="iRowVersionID" type="java.lang.Long"></field>
+      </fieldList>
+    </jdbcTable>
+    <jdbcTable id="TBL_TMX_AUDIENCE_1" datasourceId="RMDWDataSource" datasourceTableName="TBL_TMX_AUDIENCE" schemaAlias="dbo">
+      <fieldList>
+        <field id="Aud_PK" type="java.lang.Integer"></field>
+        <field id="Aud_Name" type="java.lang.String"></field>
+        <field id="Aud_Desc" type="java.lang.String"></field>
+        <field id="Aud_ActiveInd" type="java.lang.Integer"></field>
+        <field id="Aud_EmpFK" type="java.lang.Integer"></field>
+        <field id="Aud_LstUpd" type="java.sql.Timestamp"></field>
+        <field id="Aud_UsrName" type="java.lang.String"></field>
+        <field id="Aud_Lck" type="java.lang.Integer"></field>
+        <field id="Aud_IsArchived" type="java.lang.Integer"></field>
+        <field id="RowVersionId" type="java.sql.Timestamp"></field>
+        <field id="AudienceType" type="java.lang.Short"></field>
+        <field id="Aud_Code" type="java.lang.String"></field>
+        <field id="Aud_ForReporting" type="java.lang.Integer"></field>
+        <field id="nRowVersionID" type="java.math.BigDecimal"></field>
+        <field id="iRowVersionID" type="java.lang.Long"></field>
+      </fieldList>
+    </jdbcTable>
+    <jdbcTable id="TBL_TMX_ACTIVITY" datasourceId="RMDWDataSource" datasourceTableName="TBL_TMX_ACTIVITY" schemaAlias="dbo">
+      <fieldList>
+        <field id="Activity_PK" type="java.lang.Integer"></field>
+        <field id="ActivityName" type="java.lang.String"></field>
+        <field id="ActivityLabelFK" type="java.lang.Integer"></field>
+        <field id="PrntActFK" type="java.lang.Integer"></field>
+        <field id="Code" type="java.lang.String"></field>
+        <field id="CCenter" type="java.lang.Integer"></field>
+        <field id="ActivityDesc" type="java.lang.String"></field>
+        <field id="ActivityDescFmt" type="java.lang.String"></field>
+        <field id="URL" type="java.lang.String"></field>
+        <field id="Active" type="java.lang.Integer"></field>
+        <field id="OpenForReg" type="java.lang.Integer"></field>
+        <field id="NoRegReqd" type="java.lang.Integer"></field>
+        <field id="MaxAttempts" type="java.lang.Integer"></field>
+        <field id="MaxAttemptsPerParent" type="java.lang.Integer"></field>
+        <field id="Cancelled" type="java.lang.Integer"></field>
+        <field id="Hidden" type="java.lang.Integer"></field>
+        <field id="Private" type="java.lang.Integer"></field>
+        <field id="EmpNotes" type="java.lang.String"></field>
+        <field id="EmpNotesFmt" type="java.lang.String"></field>
+        <field id="InstrNotes" type="java.lang.String"></field>
+        <field id="InstrNotesFmt" type="java.lang.String"></field>
+        <field id="IsDeleted" type="java.lang.Integer"></field>
+        <field id="CostBase" type="java.math.BigDecimal"></field>
+        <field id="CostCncl" type="java.math.BigDecimal"></field>
+        <field id="CostLateCncl" type="java.math.BigDecimal"></field>
+        <field id="CostNoShow" type="java.math.BigDecimal"></field>
+        <field id="CurrencyFK" type="java.lang.Integer"></field>
+        <field id="PayTermFK" type="java.lang.Integer"></field>
+        <field id="eComReqd" type="java.lang.Integer"></field>
+        <field id="StartDt" type="java.sql.Timestamp"></field>
+        <field id="EndDt" type="java.sql.Timestamp"></field>
+        <field id="RegDeadlineDt" type="java.sql.Timestamp"></field>
+        <field id="RegCnclDeadlineDt" type="java.sql.Timestamp"></field>
+        <field id="TimezoneFK" type="java.lang.Integer"></field>
+        <field id="UseForConflictCheck" type="java.lang.Integer"></field>
+        <field id="ReqAppr" type="java.lang.Integer"></field>
+        <field id="DefApprEmpFK" type="java.lang.Integer"></field>
+        <field id="OwnerEmpFK" type="java.lang.Integer"></field>
+        <field id="Contact" type="java.lang.String"></field>
+        <field id="ReqPersonnel" type="java.lang.String"></field>
+        <field id="CBTLaunchMtdFK" type="java.lang.Integer"></field>
+        <field id="CanBeCopied" type="java.lang.Integer"></field>
+        <field id="CanBeSubscr" type="java.lang.Integer"></field>
+        <field id="CanBeFul" type="java.lang.Integer"></field>
+        <field id="RollUpFromFul" type="java.lang.Integer"></field>
+        <field id="StickyAudienceInd" type="java.lang.Integer"></field>
+        <field id="CopyOriginalActivity" type="java.lang.Integer"></field>
+        <field id="MinCapacity" type="java.lang.Integer"></field>
+        <field id="MaxCapacity" type="java.lang.Integer"></field>
+        <field id="Reserved" type="java.lang.Integer"></field>
+        <field id="RecordSession" type="java.lang.Integer"></field>
+        <field id="RequiredInd" type="java.lang.Integer"></field>
+        <field id="PickRule" type="java.lang.Integer"></field>
+        <field id="PickRuleType" type="java.lang.Integer"></field>
+        <field id="UseType" type="java.lang.Integer"></field>
+        <field id="Restricted" type="java.lang.Integer"></field>
+        <field id="ActToComplete" type="java.lang.Integer"></field>
+        <field id="ContributeRollupInd" type="java.lang.Integer"></field>
+        <field id="MinPctGrd" type="java.lang.Integer"></field>
+        <field id="EstDur" type="java.lang.Double"></field>
+        <field id="EstCrdHrs" type="java.lang.Double"></field>
+        <field id="SendActCompleteNTF" type="java.lang.Integer"></field>
+        <field id="SendActReminderNTF" type="java.lang.Integer"></field>
+        <field id="SendActRegNTF" type="java.lang.Integer"></field>
+        <field id="Ordinal" type="java.lang.Integer"></field>
+        <field id="LevelVal" type="java.lang.Integer"></field>
+        <field id="RootActivityFK" type="java.lang.Integer"></field>
+        <field id="ReferenceActFK" type="java.lang.Integer"></field>
+        <field id="OriginalPK" type="java.lang.Integer"></field>
+        <field id="DefFacFK" type="java.lang.Integer"></field>
+        <field id="HdnFrmTranscript" type="java.lang.Integer"></field>
+        <field id="ToStagingDt" type="java.sql.Timestamp"></field>
+        <field id="CreationDt" type="java.sql.Timestamp"></field>
+        <field id="CFR_Checksum" type="java.lang.Integer"></field>
+        <field id="LstUpd" type="java.sql.Timestamp"></field>
+        <field id="UsrName" type="java.lang.String"></field>
+        <field id="Lck" type="java.lang.Integer"></field>
+        <field id="Can_Learner_Sign" type="java.lang.Boolean"></field>
+        <field id="Can_InstAdmin_Sign" type="java.lang.Boolean"></field>
+        <field id="Can_Manager_Sign" type="java.lang.Boolean"></field>
+        <field id="CFR_Lck" type="java.lang.Integer"></field>
+        <field id="OriginalActivityName" type="java.lang.String"></field>
+        <field id="RegInst" type="java.lang.String"></field>
+        <field id="RegInstFmt" type="java.lang.String"></field>
+        <field id="CanExpressInterest" type="java.lang.Integer"></field>
+        <field id="CanSendEIOfferedByNotice" type="java.lang.Integer"></field>
+        <field id="isAutoComplete" type="java.lang.Integer"></field>
+        <field id="DaystoAutoComplete" type="java.lang.Integer"></field>
+        <field id="AutoCompletionStatus" type="java.lang.Integer"></field>
+        <field id="CALCCOMPCHANGE" type="java.lang.Integer"></field>
+        <field id="EnableLockDown" type="java.lang.Integer"></field>
+        <field id="LockDownType" type="java.lang.Integer"></field>
+        <field id="TriggerOffset" type="java.lang.Integer"></field>
+        <field id="RosterLockDownDate" type="java.sql.Timestamp"></field>
+        <field id="FromRosterLockDt" type="java.sql.Timestamp"></field>
+        <field id="canViewPrintCert" type="java.lang.Integer"></field>
+        <field id="Media_FK" type="java.lang.Integer"></field>
+        <field id="RowVersionId" type="java.sql.Timestamp"></field>
+        <field id="TrainingCompleted" type="java.lang.Integer"></field>
+        <field id="nRowVersionID" type="java.math.BigDecimal"></field>
+        <field id="iRowVersionID" type="java.lang.Long"></field>
+      </fieldList>
+    </jdbcTable>
+    <jdbcTable id="PERSON" datasourceId="RMDWDataSource" datasourceTableName="PERSON" schemaAlias="dbo">
+      <fieldList>
+        <field id="PersonPK" type="java.lang.Integer"></field>
+        <field id="PersonGuid" type="java.lang.String"></field>
+        <field id="PrefixCode" type="java.lang.String"></field>
+        <field id="PrefixText" type="java.lang.String"></field>
+        <field id="LastName" type="java.lang.String"></field>
+        <field id="FirstName" type="java.lang.String"></field>
+        <field id="MiddleName" type="java.lang.String"></field>
+        <field id="LastNameNative" type="java.lang.String"></field>
+        <field id="FirstNameNative" type="java.lang.String"></field>
+        <field id="FriendlyName" type="java.lang.String"></field>
+        <field id="SuffixCode" type="java.lang.String"></field>
+        <field id="SuffixText" type="java.lang.String"></field>
+        <field id="PersonNumber" type="java.lang.String"></field>
+        <field id="TypeCode" type="java.lang.Integer"></field>
+        <field id="Active" type="java.lang.Short"></field>
+        <field id="PublishCalendar" type="java.lang.Boolean"></field>
+        <field id="NoteText" type="java.lang.String"></field>
+        <field id="EthnicityCode" type="java.lang.String"></field>
+        <field id="GenderCode" type="java.lang.String"></field>
+        <field id="TimeZoneFK" type="java.lang.Integer"></field>
+        <field id="LocaleFK" type="java.lang.Integer"></field>
+        <field id="StatusCode" type="java.lang.Integer"></field>
+        <field id="CompanyCd" type="java.lang.String"></field>
+        <field id="CompanyName" type="java.lang.String"></field>
+        <field id="StartDate" type="java.sql.Timestamp"></field>
+        <field id="EndDate" type="java.sql.Timestamp"></field>
+        <field id="BirthDate" type="java.sql.Timestamp"></field>
+        <field id="LastReviewDate" type="java.sql.Timestamp"></field>
+        <field id="URL" type="java.lang.String"></field>
+        <field id="Deleted" type="java.lang.Integer"></field>
+        <field id="PersonDescription" type="java.lang.String"></field>
+        <field id="InternalInd" type="java.lang.Boolean"></field>
+        <field id="CurrencyFK" type="java.lang.Integer"></field>
+        <field id="FullName" type="java.lang.String"></field>
+        <field id="SearchKey" type="java.lang.String"></field>
+        <field id="GovtId" type="java.lang.String"></field>
+        <field id="SelfAccount" type="java.lang.Short"></field>
+        <field id="GuestAccount" type="java.lang.Integer"></field>
+        <field id="ImagePath" type="java.lang.String"></field>
+        <field id="Lck" type="java.lang.Integer"></field>
+        <field id="CreatedDate" type="java.sql.Timestamp"></field>
+        <field id="CreatedBy" type="java.lang.String"></field>
+        <field id="ModifiedDate" type="java.sql.Timestamp"></field>
+        <field id="ModifiedBy" type="java.lang.String"></field>
+        <field id="CFRChecksum" type="java.lang.Integer"></field>
+        <field id="DSUChecksum" type="java.lang.Integer"></field>
+        <field id="RowVersionId" type="java.sql.Timestamp"></field>
+        <field id="AgencySubElementCode" type="java.lang.String"></field>
+        <field id="WFMUser" type="java.lang.Boolean"></field>
+        <field id="nRowVersionID" type="java.math.BigDecimal"></field>
+        <field id="iRowVersionID" type="java.lang.Long"></field>
+      </fieldList>
+    </jdbcTable>
+    <jdbcTable id="CFR_TMX_AUDIENCE" datasourceId="RMDWDataSource" datasourceTableName="CFR_TMX_AUDIENCE" schemaAlias="dbo">
+      <fieldList>
+        <field id="Tbl_Pk" type="java.lang.Integer"></field>
+        <field id="LOGACTION" type="java.lang.String"></field>
+        <field id="LOGACTIONBY" type="java.lang.String"></field>
+        <field id="LOGACTIONTM" type="java.sql.Timestamp"></field>
+        <field id="TxnID" type="java.lang.Integer"></field>
+        <field id="Aud_PK" type="java.lang.Integer"></field>
+        <field id="Aud_Name" type="java.lang.String"></field>
+        <field id="Aud_Desc" type="java.lang.String"></field>
+        <field id="Aud_ActiveInd" type="java.lang.Integer"></field>
+        <field id="Aud_EmpFK" type="java.lang.Integer"></field>
+        <field id="Aud_LstUpd" type="java.sql.Timestamp"></field>
+        <field id="Aud_UsrName" type="java.lang.String"></field>
+        <field id="Aud_Lck" type="java.lang.Integer"></field>
+        <field id="Aud_IsArchived" type="java.lang.Integer"></field>
+        <field id="RowVersionId" type="java.sql.Timestamp"></field>
+        <field id="AudienceType" type="java.lang.Short"></field>
+        <field id="Aud_Code" type="java.lang.String"></field>
+        <field id="Aud_ForReporting" type="java.lang.Integer"></field>
+      </fieldList>
+    </jdbcTable>
+    <jdbcTable id="TBL_TMX_RULESETAUD" datasourceId="RMDWDataSource" datasourceTableName="TBL_TMX_RULESETAUD" schemaAlias="dbo">
+      <fieldList>
+        <field id="RuleSetAudience_AudienceFK" type="java.lang.Integer"></field>
+        <field id="RuleSetAudience_RuleSetFK" type="java.lang.Integer"></field>
+        <field id="RuleSetAudience_LstUpd" type="java.sql.Timestamp"></field>
+        <field id="RuleSetAudience_UsrName" type="java.lang.String"></field>
+        <field id="RuleSetAudience_Lck" type="java.lang.Integer"></field>
+        <field id="RowVersionId" type="java.sql.Timestamp"></field>
+        <field id="nRowVersionID" type="java.math.BigDecimal"></field>
+        <field id="iRowVersionID" type="java.lang.Long"></field>
+      </fieldList>
+    </jdbcTable>
+    <jdbcTable id="CFR_TMX_RULESETAUD" datasourceId="RMDWDataSource" datasourceTableName="CFR_TMX_RULESETAUD" schemaAlias="dbo">
+      <fieldList>
+        <field id="Tbl_Pk" type="java.lang.Integer"></field>
+        <field id="LOGACTION" type="java.lang.String"></field>
+        <field id="LOGACTIONBY" type="java.lang.String"></field>
+        <field id="LOGACTIONTM" type="java.sql.Timestamp"></field>
+        <field id="TxnID" type="java.lang.Integer"></field>
+        <field id="RuleSetAudience_AudienceFK" type="java.lang.Integer"></field>
+        <field id="RuleSetAudience_RuleSetFK" type="java.lang.Integer"></field>
+        <field id="RuleSetAudience_LstUpd" type="java.sql.Timestamp"></field>
+        <field id="RuleSetAudience_UsrName" type="java.lang.String"></field>
+        <field id="RuleSetAudience_Lck" type="java.lang.Integer"></field>
+        <field id="RowVersionId" type="java.sql.Timestamp"></field>
+      </fieldList>
+    </jdbcTable>
+    <jdbcTable id="TBL_TMX_RULESET" datasourceId="RMDWDataSource" datasourceTableName="TBL_TMX_RULESET" schemaAlias="dbo">
+      <fieldList>
+        <field id="RuleSet_PK" type="java.lang.Integer"></field>
+        <field id="RuleSet_Name" type="java.lang.String"></field>
+        <field id="RuleSet_ExpiredInd" type="java.lang.Integer"></field>
+        <field id="RuleSet_RuleCount" type="java.lang.Integer"></field>
+        <field id="RuleSet_LstUpd" type="java.sql.Timestamp"></field>
+        <field id="RuleSet_UsrName" type="java.lang.String"></field>
+        <field id="RuleSet_Lck" type="java.lang.Integer"></field>
+        <field id="RowVersionId" type="java.sql.Timestamp"></field>
+        <field id="nRowVersionID" type="java.math.BigDecimal"></field>
+        <field id="iRowVersionID" type="java.lang.Long"></field>
+      </fieldList>
+    </jdbcTable>
+    <jdbcTable id="CFR_TMX_RULESET" datasourceId="RMDWDataSource" datasourceTableName="CFR_TMX_RULESET" schemaAlias="dbo">
+      <fieldList>
+        <field id="Tbl_Pk" type="java.lang.Integer"></field>
+        <field id="LOGACTION" type="java.lang.String"></field>
+        <field id="LOGACTIONBY" type="java.lang.String"></field>
+        <field id="LOGACTIONTM" type="java.sql.Timestamp"></field>
+        <field id="TxnID" type="java.lang.Integer"></field>
+        <field id="RuleSet_PK" type="java.lang.Integer"></field>
+        <field id="RuleSet_Name" type="java.lang.String"></field>
+        <field id="RuleSet_ExpiredInd" type="java.lang.Integer"></field>
+        <field id="RuleSet_RuleCount" type="java.lang.Integer"></field>
+        <field id="RuleSet_LstUpd" type="java.sql.Timestamp"></field>
+        <field id="RuleSet_UsrName" type="java.lang.String"></field>
+        <field id="RuleSet_Lck" type="java.lang.Integer"></field>
+        <field id="RowVersionId" type="java.sql.Timestamp"></field>
+      </fieldList>
+    </jdbcTable>
+    <jdbcTable id="TBL_TMX_RULESETRULE" datasourceId="RMDWDataSource" datasourceTableName="TBL_TMX_RULESETRULE" schemaAlias="dbo">
+      <fieldList>
+        <field id="RuleSetRule_RuleFK" type="java.lang.Integer"></field>
+        <field id="RuleSetRule_RuleSetFK" type="java.lang.Integer"></field>
+        <field id="RuleSetRule_LstUpd" type="java.sql.Timestamp"></field>
+        <field id="RuleSetRule_UsrName" type="java.lang.String"></field>
+        <field id="RuleSetRule_Lck" type="java.lang.Integer"></field>
+        <field id="RowVersionId" type="java.sql.Timestamp"></field>
+      </fieldList>
+    </jdbcTable>
+    <jdbcTable id="CFR_TMX_RULESETRULE" datasourceId="RMDWDataSource" datasourceTableName="CFR_TMX_RULESETRULE" schemaAlias="dbo">
+      <fieldList>
+        <field id="Tbl_Pk" type="java.lang.Integer"></field>
+        <field id="LOGACTION" type="java.lang.String"></field>
+        <field id="LOGACTIONBY" type="java.lang.String"></field>
+        <field id="LOGACTIONTM" type="java.sql.Timestamp"></field>
+        <field id="TxnID" type="java.lang.Integer"></field>
+        <field id="RuleSetRule_RuleFK" type="java.lang.Integer"></field>
+        <field id="RuleSetRule_RuleSetFK" type="java.lang.Integer"></field>
+        <field id="RuleSetRule_LstUpd" type="java.sql.Timestamp"></field>
+        <field id="RuleSetRule_UsrName" type="java.lang.String"></field>
+        <field id="RuleSetRule_Lck" type="java.lang.Integer"></field>
+        <field id="RowVersionId" type="java.sql.Timestamp"></field>
+      </fieldList>
+    </jdbcTable>
+    <jdbcTable id="TBL_TMX_RULE" datasourceId="RMDWDataSource" datasourceTableName="TBL_TMX_RULE" schemaAlias="dbo">
+      <fieldList>
+        <field id="Rule_PK" type="java.lang.Integer"></field>
+        <field id="Rule_RuleDefFK" type="java.lang.Integer"></field>
+        <field id="Rule_Name" type="java.lang.String"></field>
+        <field id="Rule_UsrCount" type="java.lang.Integer"></field>
+        <field id="Rule_ObjCount" type="java.lang.Integer"></field>
+        <field id="Rule_LstUpd" type="java.sql.Timestamp"></field>
+        <field id="Rule_UsrName" type="java.lang.String"></field>
+        <field id="Rule_Lck" type="java.lang.Integer"></field>
+        <field id="RowVersionId" type="java.sql.Timestamp"></field>
+      </fieldList>
+    </jdbcTable>
+    <jdbcTable id="CFR_TMX_RULE" datasourceId="RMDWDataSource" datasourceTableName="CFR_TMX_RULE" schemaAlias="dbo">
+      <fieldList>
+        <field id="Tbl_Pk" type="java.lang.Integer"></field>
+        <field id="LOGACTION" type="java.lang.String"></field>
+        <field id="LOGACTIONBY" type="java.lang.String"></field>
+        <field id="LOGACTIONTM" type="java.sql.Timestamp"></field>
+        <field id="TxnID" type="java.lang.Integer"></field>
+        <field id="Rule_PK" type="java.lang.Integer"></field>
+        <field id="Rule_RuleDefFK" type="java.lang.Integer"></field>
+        <field id="Rule_Name" type="java.lang.String"></field>
+        <field id="Rule_UsrCount" type="java.lang.Integer"></field>
+        <field id="Rule_ObjCount" type="java.lang.Integer"></field>
+        <field id="Rule_LstUpd" type="java.sql.Timestamp"></field>
+        <field id="Rule_UsrName" type="java.lang.String"></field>
+        <field id="Rule_Lck" type="java.lang.Integer"></field>
+        <field id="RowVersionId" type="java.sql.Timestamp"></field>
+      </fieldList>
+    </jdbcTable>
+    <jdbcTable id="TBL_TMX_RULEDATA" datasourceId="RMDWDataSource" datasourceTableName="TBL_TMX_RULEDATA" schemaAlias="dbo">
+      <fieldList>
+        <field id="RuleFK" type="java.lang.Integer"></field>
+        <field id="Rule_CriteriaFK" type="java.lang.Integer"></field>
+        <field id="Rule_OP" type="java.lang.String"></field>
+        <field id="Rule_Val" type="java.lang.Integer"></field>
+        <field id="Rule_MinVal" type="java.lang.Integer"></field>
+        <field id="Rule_MaxVal" type="java.lang.Integer"></field>
+        <field id="Rule_Interval" type="java.lang.Integer"></field>
+        <field id="Rule_Date" type="java.sql.Timestamp"></field>
+        <field id="Rule_DateMin" type="java.sql.Timestamp"></field>
+        <field id="Rule_DateMax" type="java.sql.Timestamp"></field>
+        <field id="Rule_Text" type="java.lang.String"></field>
+        <field id="Rule_Val_Float" type="java.lang.Double"></field>
+        <field id="Rule_MinVal_Float" type="java.lang.Double"></field>
+        <field id="Rule_MaxVal_Float" type="java.lang.Double"></field>
+        <field id="Rule_Float_Units" type="java.lang.Integer"></field>
+        <field id="Rule_CustomData" type="java.lang.String"></field>
+        <field id="LstUpd" type="java.sql.Timestamp"></field>
+        <field id="UserName" type="java.lang.String"></field>
+        <field id="RowVersionId" type="java.sql.Timestamp"></field>
+      </fieldList>
+    </jdbcTable>
+    <jdbcTable id="CFR_TMX_RULEDATA" datasourceId="RMDWDataSource" datasourceTableName="CFR_TMX_RULEDATA" schemaAlias="dbo">
+      <fieldList>
+        <field id="Tbl_Pk" type="java.lang.Integer"></field>
+        <field id="LOGACTION" type="java.lang.String"></field>
+        <field id="LOGACTIONBY" type="java.lang.String"></field>
+        <field id="LOGACTIONTM" type="java.sql.Timestamp"></field>
+        <field id="TxnID" type="java.lang.Integer"></field>
+        <field id="RuleFK" type="java.lang.Integer"></field>
+        <field id="Rule_CriteriaFK" type="java.lang.Integer"></field>
+        <field id="Rule_OP" type="java.lang.String"></field>
+        <field id="Rule_Val" type="java.lang.Integer"></field>
+        <field id="Rule_MinVal" type="java.lang.Integer"></field>
+        <field id="Rule_MaxVal" type="java.lang.Integer"></field>
+        <field id="Rule_Interval" type="java.lang.Integer"></field>
+        <field id="Rule_Date" type="java.sql.Timestamp"></field>
+        <field id="Rule_DateMin" type="java.sql.Timestamp"></field>
+        <field id="Rule_DateMax" type="java.sql.Timestamp"></field>
+        <field id="Rule_Text" type="java.lang.String"></field>
+        <field id="Rule_Val_Float" type="java.lang.Double"></field>
+        <field id="Rule_MinVal_Float" type="java.lang.Double"></field>
+        <field id="Rule_MaxVal_Float" type="java.lang.Double"></field>
+        <field id="Rule_Float_Units" type="java.lang.Integer"></field>
+        <field id="Rule_CustomData" type="java.lang.String"></field>
+        <field id="LstUpd" type="java.sql.Timestamp"></field>
+        <field id="UserName" type="java.lang.String"></field>
+        <field id="RowVersionId" type="java.sql.Timestamp"></field>
+      </fieldList>
+    </jdbcTable>
+    <jdbcTable id="TBL_TMX_RULEDEF_CRITERIA" datasourceId="RMDWDataSource" datasourceTableName="TBL_TMX_RULEDEF_CRITERIA" schemaAlias="dbo">
+      <fieldList>
+        <field id="RuleCriteria_PK" type="java.lang.Integer"></field>
+        <field id="RuleDefFK" type="java.lang.Integer"></field>
+        <field id="RuleCriteria_CriteriaTypeFK" type="java.lang.Integer"></field>
+        <field id="RuleCriteria_Pivottable" type="java.lang.String"></field>
+        <field id="RuleCriteria_AllAny_Flag" type="java.lang.Integer"></field>
+        <field id="RuleCriteria_Lookup_Type" type="java.lang.Boolean"></field>
+        <field id="RuleCriteria_Lookup_Page" type="java.lang.String"></field>
+        <field id="RuleCriteria_Lookup_SumPage" type="java.lang.String"></field>
+        <field id="RuleCriteria_Lookup_SecRole" type="java.lang.String"></field>
+        <field id="RuleCriteria_Int_Interval" type="java.lang.Boolean"></field>
+        <field id="RuleCriteria_Float_Units" type="java.lang.Integer"></field>
+        <field id="RuleCriteria_String_Type" type="java.lang.Integer"></field>
+        <field id="RuleCriteria_List_Procedure" type="java.lang.String"></field>
+        <field id="RuleCriteria_CustomCriteria" type="java.lang.String"></field>
+        <field id="RuleCriteria_default" type="java.lang.String"></field>
+        <field id="RuleCriteria_IsMandatory" type="java.lang.Integer"></field>
+        <field id="LstUpd" type="java.sql.Timestamp"></field>
+        <field id="UserName" type="java.lang.String"></field>
+        <field id="RowVersionId" type="java.sql.Timestamp"></field>
+        <field id="RuleCriteria_Browse_LookupPage" type="java.lang.String"></field>
+        <field id="RuleCriteria_HasNoValue" type="java.lang.Boolean"></field>
+      </fieldList>
+    </jdbcTable>
+    <jdbcTable id="TBL_TMX_DATASETUSERS" datasourceId="RMDWDataSource" datasourceTableName="TBL_TMX_DATASETUSERS" schemaAlias="dbo">
+      <fieldList>
+        <field id="DataSetUsers_DataSetFK" type="java.lang.Integer"></field>
+        <field id="DataSetUsers_EmpFK" type="java.lang.Integer"></field>
+        <field id="DataSetUsers_AudienceFK" type="java.lang.Integer"></field>
+        <field id="DataSetUsers_JoiningDate" type="java.sql.Timestamp"></field>
+        <field id="LstUpd" type="java.sql.Timestamp"></field>
+        <field id="RowVersionId" type="java.sql.Timestamp"></field>
+        <field id="nRowVersionID" type="java.math.BigDecimal"></field>
+        <field id="iRowVersionID" type="java.lang.Long"></field>
+      </fieldList>
+    </jdbcTable>
+    <jdbcTable id="JoinTree_1" datasourceId="RMDWDataSource" datasourceTableName="CFR_TMX_ACTAUDREQ" schemaAlias="dbo">
+      <fieldList>
+        <field id="PERSON.PersonPK" type="java.lang.Integer"></field>
+        <field id="PERSON.PersonGuid" type="java.lang.String"></field>
+        <field id="PERSON.PrefixCode" type="java.lang.String"></field>
+        <field id="PERSON.PrefixText" type="java.lang.String"></field>
+        <field id="PERSON.LastName" type="java.lang.String"></field>
+        <field id="PERSON.FirstName" type="java.lang.String"></field>
+        <field id="PERSON.MiddleName" type="java.lang.String"></field>
+        <field id="PERSON.LastNameNative" type="java.lang.String"></field>
+        <field id="PERSON.FirstNameNative" type="java.lang.String"></field>
+        <field id="PERSON.FriendlyName" type="java.lang.String"></field>
+        <field id="PERSON.SuffixCode" type="java.lang.String"></field>
+        <field id="PERSON.SuffixText" type="java.lang.String"></field>
+        <field id="PERSON.PersonNumber" type="java.lang.String"></field>
+        <field id="PERSON.TypeCode" type="java.lang.Integer"></field>
+        <field id="PERSON.Active" type="java.lang.Short"></field>
+        <field id="PERSON.PublishCalendar" type="java.lang.Boolean"></field>
+        <field id="PERSON.NoteText" type="java.lang.String"></field>
+        <field id="PERSON.EthnicityCode" type="java.lang.String"></field>
+        <field id="PERSON.GenderCode" type="java.lang.String"></field>
+        <field id="PERSON.TimeZoneFK" type="java.lang.Integer"></field>
+        <field id="PERSON.LocaleFK" type="java.lang.Integer"></field>
+        <field id="PERSON.StatusCode" type="java.lang.Integer"></field>
+        <field id="PERSON.CompanyCd" type="java.lang.String"></field>
+        <field id="PERSON.CompanyName" type="java.lang.String"></field>
+        <field id="PERSON.StartDate" type="java.sql.Timestamp"></field>
+        <field id="PERSON.EndDate" type="java.sql.Timestamp"></field>
+        <field id="PERSON.BirthDate" type="java.sql.Timestamp"></field>
+        <field id="PERSON.LastReviewDate" type="java.sql.Timestamp"></field>
+        <field id="PERSON.URL" type="java.lang.String"></field>
+        <field id="PERSON.Deleted" type="java.lang.Integer"></field>
+        <field id="PERSON.PersonDescription" type="java.lang.String"></field>
+        <field id="PERSON.InternalInd" type="java.lang.Boolean"></field>
+        <field id="PERSON.CurrencyFK" type="java.lang.Integer"></field>
+        <field id="PERSON.FullName" type="java.lang.String"></field>
+        <field id="PERSON.SearchKey" type="java.lang.String"></field>
+        <field id="PERSON.GovtId" type="java.lang.String"></field>
+        <field id="PERSON.SelfAccount" type="java.lang.Short"></field>
+        <field id="PERSON.GuestAccount" type="java.lang.Integer"></field>
+        <field id="PERSON.ImagePath" type="java.lang.String"></field>
+        <field id="PERSON.Lck" type="java.lang.Integer"></field>
+        <field id="PERSON.CreatedDate" type="java.sql.Timestamp"></field>
+        <field id="PERSON.CreatedBy" type="java.lang.String"></field>
+        <field id="PERSON.ModifiedDate" type="java.sql.Timestamp"></field>
+        <field id="PERSON.ModifiedBy" type="java.lang.String"></field>
+        <field id="PERSON.CFRChecksum" type="java.lang.Integer"></field>
+        <field id="PERSON.DSUChecksum" type="java.lang.Integer"></field>
+        <field id="PERSON.RowVersionId" type="java.sql.Timestamp"></field>
+        <field id="PERSON.AgencySubElementCode" type="java.lang.String"></field>
+        <field id="PERSON.WFMUser" type="java.lang.Boolean"></field>
+        <field id="PERSON.nRowVersionID" type="java.math.BigDecimal"></field>
+        <field id="PERSON.iRowVersionID" type="java.lang.Long"></field>
+        <field id="CFR_TMX_ACTAUDREQ.Tbl_Pk" type="java.lang.Integer"></field>
+        <field id="CFR_TMX_ACTAUDREQ.LOGACTION" type="java.lang.String"></field>
+        <field id="CFR_TMX_ACTAUDREQ.LOGACTIONBY" type="java.lang.String"></field>
+        <field id="CFR_TMX_ACTAUDREQ.LOGACTIONTM" type="java.sql.Timestamp"></field>
+        <field id="CFR_TMX_ACTAUDREQ.TxnID" type="java.lang.Integer"></field>
+        <field id="CFR_TMX_ACTAUDREQ.ActivityFK" type="java.lang.Integer"></field>
+        <field id="CFR_TMX_ACTAUDREQ.AudienceFK" type="java.lang.Integer"></field>
+        <field id="CFR_TMX_ACTAUDREQ.PrtyFK" type="java.lang.Integer"></field>
+        <field id="CFR_TMX_ACTAUDREQ.DueRule" type="java.lang.Integer"></field>
+        <field id="CFR_TMX_ACTAUDREQ.DueDate" type="java.sql.Timestamp"></field>
+        <field id="CFR_TMX_ACTAUDREQ.DueDays" type="java.lang.Integer"></field>
+        <field id="CFR_TMX_ACTAUDREQ.PlanDate" type="java.sql.Timestamp"></field>
+        <field id="CFR_TMX_ACTAUDREQ.ReqInd" type="java.lang.Integer"></field>
+        <field id="CFR_TMX_ACTAUDREQ.Notes" type="java.lang.String"></field>
+        <field id="CFR_TMX_ACTAUDREQ.AssignmentNotes" type="java.lang.String"></field>
+        <field id="CFR_TMX_ACTAUDREQ.CFR_Checksum" type="java.lang.Integer"></field>
+        <field id="CFR_TMX_ACTAUDREQ.LstUpd" type="java.sql.Timestamp"></field>
+        <field id="CFR_TMX_ACTAUDREQ.UsrName" type="java.lang.String"></field>
+        <field id="CFR_TMX_ACTAUDREQ.Lck" type="java.lang.Integer"></field>
+        <field id="CFR_TMX_ACTAUDREQ.OwnerFK" type="java.lang.Integer"></field>
+        <field id="CFR_TMX_ACTAUDREQ.TimeZoneFK" type="java.lang.Integer"></field>
+        <field id="CFR_TMX_ACTAUDREQ.RowVersionId" type="java.sql.Timestamp"></field>
+        <field id="CFR_TMX_ACTAUDREQ.StartRule" type="java.lang.Integer"></field>
+        <field id="CFR_TMX_ACTAUDREQ.StartDate" type="java.sql.Timestamp"></field>
+        <field id="CFR_TMX_ACTAUDREQ.StartDays" type="java.lang.Integer"></field>
+        <field id="CFR_TMX_ACTAUDREQ.StartDtTimeZoneFK" type="java.lang.Integer"></field>
+        <field id="CFR_TMX_ACTAUDREQ.IgnoreCompletion" type="java.lang.Boolean"></field>
+        <field id="CFR_TMX_ACTAUDREQ.CompletionCutoffDate" type="java.sql.Timestamp"></field>
+        <field id="CFR_TMX_ACTAUDREQ.ArchivalDate" type="java.sql.Timestamp"></field>
+        <field id="TBL_TMX_AUDIENCE.Aud_PK" type="java.lang.Integer"></field>
+        <field id="TBL_TMX_AUDIENCE.Aud_Name" type="java.lang.String"></field>
+        <field id="TBL_TMX_AUDIENCE.Aud_Desc" type="java.lang.String"></field>
+        <field id="TBL_TMX_AUDIENCE.Aud_ActiveInd" type="java.lang.Integer"></field>
+        <field id="TBL_TMX_AUDIENCE.Aud_EmpFK" type="java.lang.Integer"></field>
+        <field id="TBL_TMX_AUDIENCE.Aud_LstUpd" type="java.sql.Timestamp"></field>
+        <field id="TBL_TMX_AUDIENCE.Aud_UsrName" type="java.lang.String"></field>
+        <field id="TBL_TMX_AUDIENCE.Aud_Lck" type="java.lang.Integer"></field>
+        <field id="TBL_TMX_AUDIENCE.Aud_IsArchived" type="java.lang.Integer"></field>
+        <field id="TBL_TMX_AUDIENCE.RowVersionId" type="java.sql.Timestamp"></field>
+        <field id="TBL_TMX_AUDIENCE.AudienceType" type="java.lang.Short"></field>
+        <field id="TBL_TMX_AUDIENCE.Aud_Code" type="java.lang.String"></field>
+        <field id="TBL_TMX_AUDIENCE.Aud_ForReporting" type="java.lang.Integer"></field>
+        <field id="TBL_TMX_AUDIENCE.nRowVersionID" type="java.math.BigDecimal"></field>
+        <field id="TBL_TMX_AUDIENCE.iRowVersionID" type="java.lang.Long"></field>
+        <field id="TBL_TMX_ACTIVITY.Activity_PK" type="java.lang.Integer"></field>
+        <field id="TBL_TMX_ACTIVITY.ActivityName" type="java.lang.String"></field>
+        <field id="TBL_TMX_ACTIVITY.ActivityLabelFK" type="java.lang.Integer"></field>
+        <field id="TBL_TMX_ACTIVITY.PrntActFK" type="java.lang.Integer"></field>
+        <field id="TBL_TMX_ACTIVITY.Code" type="java.lang.String"></field>
+        <field id="TBL_TMX_ACTIVITY.CCenter" type="java.lang.Integer"></field>
+        <field id="TBL_TMX_ACTIVITY.ActivityDesc" type="java.lang.String"></field>
+        <field id="TBL_TMX_ACTIVITY.ActivityDescFmt" type="java.lang.String"></field>
+        <field id="TBL_TMX_ACTIVITY.URL" type="java.lang.String"></field>
+        <field id="TBL_TMX_ACTIVITY.Active" type="java.lang.Integer"></field>
+        <field id="TBL_TMX_ACTIVITY.OpenForReg" type="java.lang.Integer"></field>
+        <field id="TBL_TMX_ACTIVITY.NoRegReqd" type="java.lang.Integer"></field>
+        <field id="TBL_TMX_ACTIVITY.MaxAttempts" type="java.lang.Integer"></field>
+        <field id="TBL_TMX_ACTIVITY.MaxAttemptsPerParent" type="java.lang.Integer"></field>
+        <field id="TBL_TMX_ACTIVITY.Cancelled" type="java.lang.Integer"></field>
+        <field id="TBL_TMX_ACTIVITY.Hidden" type="java.lang.Integer"></field>
+        <field id="TBL_TMX_ACTIVITY.Private" type="java.lang.Integer"></field>
+        <field id="TBL_TMX_ACTIVITY.EmpNotes" type="java.lang.String"></field>
+        <field id="TBL_TMX_ACTIVITY.EmpNotesFmt" type="java.lang.String"></field>
+        <field id="TBL_TMX_ACTIVITY.InstrNotes" type="java.lang.String"></field>
+        <field id="TBL_TMX_ACTIVITY.InstrNotesFmt" type="java.lang.String"></field>
+        <field id="TBL_TMX_ACTIVITY.IsDeleted" type="java.lang.Integer"></field>
+        <field id="TBL_TMX_ACTIVITY.CostBase" type="java.math.BigDecimal"></field>
+        <field id="TBL_TMX_ACTIVITY.CostCncl" type="java.math.BigDecimal"></field>
+        <field id="TBL_TMX_ACTIVITY.CostLateCncl" type="java.math.BigDecimal"></field>
+        <field id="TBL_TMX_ACTIVITY.CostNoShow" type="java.math.BigDecimal"></field>
+        <field id="TBL_TMX_ACTIVITY.CurrencyFK" type="java.lang.Integer"></field>
+        <field id="TBL_TMX_ACTIVITY.PayTermFK" type="java.lang.Integer"></field>
+        <field id="TBL_TMX_ACTIVITY.eComReqd" type="java.lang.Integer"></field>
+        <field id="TBL_TMX_ACTIVITY.StartDt" type="java.sql.Timestamp"></field>
+        <field id="TBL_TMX_ACTIVITY.EndDt" type="java.sql.Timestamp"></field>
+        <field id="TBL_TMX_ACTIVITY.RegDeadlineDt" type="java.sql.Timestamp"></field>
+        <field id="TBL_TMX_ACTIVITY.RegCnclDeadlineDt" type="java.sql.Timestamp"></field>
+        <field id="TBL_TMX_ACTIVITY.TimezoneFK" type="java.lang.Integer"></field>
+        <field id="TBL_TMX_ACTIVITY.UseForConflictCheck" type="java.lang.Integer"></field>
+        <field id="TBL_TMX_ACTIVITY.ReqAppr" type="java.lang.Integer"></field>
+        <field id="TBL_TMX_ACTIVITY.DefApprEmpFK" type="java.lang.Integer"></field>
+        <field id="TBL_TMX_ACTIVITY.OwnerEmpFK" type="java.lang.Integer"></field>
+        <field id="TBL_TMX_ACTIVITY.Contact" type="java.lang.String"></field>
+        <field id="TBL_TMX_ACTIVITY.ReqPersonnel" type="java.lang.String"></field>
+        <field id="TBL_TMX_ACTIVITY.CBTLaunchMtdFK" type="java.lang.Integer"></field>
+        <field id="TBL_TMX_ACTIVITY.CanBeCopied" type="java.lang.Integer"></field>
+        <field id="TBL_TMX_ACTIVITY.CanBeSubscr" type="java.lang.Integer"></field>
+        <field id="TBL_TMX_ACTIVITY.CanBeFul" type="java.lang.Integer"></field>
+        <field id="TBL_TMX_ACTIVITY.RollUpFromFul" type="java.lang.Integer"></field>
+        <field id="TBL_TMX_ACTIVITY.StickyAudienceInd" type="java.lang.Integer"></field>
+        <field id="TBL_TMX_ACTIVITY.CopyOriginalActivity" type="java.lang.Integer"></field>
+        <field id="TBL_TMX_ACTIVITY.MinCapacity" type="java.lang.Integer"></field>
+        <field id="TBL_TMX_ACTIVITY.MaxCapacity" type="java.lang.Integer"></field>
+        <field id="TBL_TMX_ACTIVITY.Reserved" type="java.lang.Integer"></field>
+        <field id="TBL_TMX_ACTIVITY.RecordSession" type="java.lang.Integer"></field>
+        <field id="TBL_TMX_ACTIVITY.RequiredInd" type="java.lang.Integer"></field>
+        <field id="TBL_TMX_ACTIVITY.PickRule" type="java.lang.Integer"></field>
+        <field id="TBL_TMX_ACTIVITY.PickRuleType" type="java.lang.Integer"></field>
+        <field id="TBL_TMX_ACTIVITY.UseType" type="java.lang.Integer"></field>
+        <field id="TBL_TMX_ACTIVITY.Restricted" type="java.lang.Integer"></field>
+        <field id="TBL_TMX_ACTIVITY.ActToComplete" type="java.lang.Integer"></field>
+        <field id="TBL_TMX_ACTIVITY.ContributeRollupInd" type="java.lang.Integer"></field>
+        <field id="TBL_TMX_ACTIVITY.MinPctGrd" type="java.lang.Integer"></field>
+        <field id="TBL_TMX_ACTIVITY.EstDur" type="java.lang.Double"></field>
+        <field id="TBL_TMX_ACTIVITY.EstCrdHrs" type="java.lang.Double"></field>
+        <field id="TBL_TMX_ACTIVITY.SendActCompleteNTF" type="java.lang.Integer"></field>
+        <field id="TBL_TMX_ACTIVITY.SendActReminderNTF" type="java.lang.Integer"></field>
+        <field id="TBL_TMX_ACTIVITY.SendActRegNTF" type="java.lang.Integer"></field>
+        <field id="TBL_TMX_ACTIVITY.Ordinal" type="java.lang.Integer"></field>
+        <field id="TBL_TMX_ACTIVITY.LevelVal" type="java.lang.Integer"></field>
+        <field id="TBL_TMX_ACTIVITY.RootActivityFK" type="java.lang.Integer"></field>
+        <field id="TBL_TMX_ACTIVITY.ReferenceActFK" type="java.lang.Integer"></field>
+        <field id="TBL_TMX_ACTIVITY.OriginalPK" type="java.lang.Integer"></field>
+        <field id="TBL_TMX_ACTIVITY.DefFacFK" type="java.lang.Integer"></field>
+        <field id="TBL_TMX_ACTIVITY.HdnFrmTranscript" type="java.lang.Integer"></field>
+        <field id="TBL_TMX_ACTIVITY.ToStagingDt" type="java.sql.Timestamp"></field>
+        <field id="TBL_TMX_ACTIVITY.CreationDt" type="java.sql.Timestamp"></field>
+        <field id="TBL_TMX_ACTIVITY.CFR_Checksum" type="java.lang.Integer"></field>
+        <field id="TBL_TMX_ACTIVITY.LstUpd" type="java.sql.Timestamp"></field>
+        <field id="TBL_TMX_ACTIVITY.UsrName" type="java.lang.String"></field>
+        <field id="TBL_TMX_ACTIVITY.Lck" type="java.lang.Integer"></field>
+        <field id="TBL_TMX_ACTIVITY.Can_Learner_Sign" type="java.lang.Boolean"></field>
+        <field id="TBL_TMX_ACTIVITY.Can_InstAdmin_Sign" type="java.lang.Boolean"></field>
+        <field id="TBL_TMX_ACTIVITY.Can_Manager_Sign" type="java.lang.Boolean"></field>
+        <field id="TBL_TMX_ACTIVITY.CFR_Lck" type="java.lang.Integer"></field>
+        <field id="TBL_TMX_ACTIVITY.OriginalActivityName" type="java.lang.String"></field>
+        <field id="TBL_TMX_ACTIVITY.RegInst" type="java.lang.String"></field>
+        <field id="TBL_TMX_ACTIVITY.RegInstFmt" type="java.lang.String"></field>
+        <field id="TBL_TMX_ACTIVITY.CanExpressInterest" type="java.lang.Integer"></field>
+        <field id="TBL_TMX_ACTIVITY.CanSendEIOfferedByNotice" type="java.lang.Integer"></field>
+        <field id="TBL_TMX_ACTIVITY.isAutoComplete" type="java.lang.Integer"></field>
+        <field id="TBL_TMX_ACTIVITY.DaystoAutoComplete" type="java.lang.Integer"></field>
+        <field id="TBL_TMX_ACTIVITY.AutoCompletionStatus" type="java.lang.Integer"></field>
+        <field id="TBL_TMX_ACTIVITY.CALCCOMPCHANGE" type="java.lang.Integer"></field>
+        <field id="TBL_TMX_ACTIVITY.EnableLockDown" type="java.lang.Integer"></field>
+        <field id="TBL_TMX_ACTIVITY.LockDownType" type="java.lang.Integer"></field>
+        <field id="TBL_TMX_ACTIVITY.TriggerOffset" type="java.lang.Integer"></field>
+        <field id="TBL_TMX_ACTIVITY.RosterLockDownDate" type="java.sql.Timestamp"></field>
+        <field id="TBL_TMX_ACTIVITY.FromRosterLockDt" type="java.sql.Timestamp"></field>
+        <field id="TBL_TMX_ACTIVITY.canViewPrintCert" type="java.lang.Integer"></field>
+        <field id="TBL_TMX_ACTIVITY.Media_FK" type="java.lang.Integer"></field>
+        <field id="TBL_TMX_ACTIVITY.RowVersionId" type="java.sql.Timestamp"></field>
+        <field id="TBL_TMX_ACTIVITY.TrainingCompleted" type="java.lang.Integer"></field>
+        <field id="TBL_TMX_ACTIVITY.nRowVersionID" type="java.math.BigDecimal"></field>
+        <field id="TBL_TMX_ACTIVITY.iRowVersionID" type="java.lang.Long"></field>
+      </fieldList>
+      <joinInfo alias="CFR_TMX_ACTAUDREQ" referenceId="CFR_TMX_ACTAUDREQ"></joinInfo>
+      <joinList>
+        <join expr="CFR_TMX_ACTAUDREQ.AudienceFK == TBL_TMX_AUDIENCE.Aud_PK" left="CFR_TMX_ACTAUDREQ" right="TBL_TMX_AUDIENCE" type="inner" weight="1"></join>
+        <join expr="CFR_TMX_ACTAUDREQ.ActivityFK == TBL_TMX_ACTIVITY.Activity_PK" left="CFR_TMX_ACTAUDREQ" right="TBL_TMX_ACTIVITY" type="inner" weight="1"></join>
+        <join expr="CFR_TMX_ACTAUDREQ.OwnerFK == PERSON.PersonPK" left="CFR_TMX_ACTAUDREQ" right="PERSON" type="inner" weight="1"></join>
+      </joinList>
+      <joinOptions></joinOptions>
+      <tableRefList>
+        <tableRef alwaysIncludeTable="false" tableAlias="PERSON" tableId="PERSON"></tableRef>
+        <tableRef alwaysIncludeTable="false" tableAlias="CFR_TMX_ACTAUDREQ" tableId="CFR_TMX_ACTAUDREQ"></tableRef>
+        <tableRef alwaysIncludeTable="false" tableAlias="TBL_TMX_AUDIENCE" tableId="TBL_TMX_AUDIENCE"></tableRef>
+        <tableRef alwaysIncludeTable="false" tableAlias="TBL_TMX_ACTIVITY" tableId="TBL_TMX_ACTIVITY"></tableRef>
+      </tableRefList>
+    </jdbcTable>
+    <jdbcTable id="JoinTree_3" datasourceId="RMDWDataSource" datasourceTableName="CFR_TMX_RULESETAUD" schemaAlias="dbo">
+      <fieldList>
+        <field id="CFR_TMX_RULESETAUD.Tbl_Pk" type="java.lang.Integer"></field>
+        <field id="CFR_TMX_RULESETAUD.LOGACTION" type="java.lang.String"></field>
+        <field id="CFR_TMX_RULESETAUD.LOGACTIONBY" type="java.lang.String"></field>
+        <field id="CFR_TMX_RULESETAUD.LOGACTIONTM" type="java.sql.Timestamp"></field>
+        <field id="CFR_TMX_RULESETAUD.TxnID" type="java.lang.Integer"></field>
+        <field id="CFR_TMX_RULESETAUD.RuleSetAudience_AudienceFK" type="java.lang.Integer"></field>
+        <field id="CFR_TMX_RULESETAUD.RuleSetAudience_RuleSetFK" type="java.lang.Integer"></field>
+        <field id="CFR_TMX_RULESETAUD.RuleSetAudience_LstUpd" type="java.sql.Timestamp"></field>
+        <field id="CFR_TMX_RULESETAUD.RuleSetAudience_UsrName" type="java.lang.String"></field>
+        <field id="CFR_TMX_RULESETAUD.RuleSetAudience_Lck" type="java.lang.Integer"></field>
+        <field id="CFR_TMX_RULESETAUD.RowVersionId" type="java.sql.Timestamp"></field>
+        <field id="TBL_TMX_AUDIENCE_1.Aud_PK" type="java.lang.Integer"></field>
+        <field id="TBL_TMX_AUDIENCE_1.Aud_Name" type="java.lang.String"></field>
+        <field id="TBL_TMX_AUDIENCE_1.Aud_Desc" type="java.lang.String"></field>
+        <field id="TBL_TMX_AUDIENCE_1.Aud_ActiveInd" type="java.lang.Integer"></field>
+        <field id="TBL_TMX_AUDIENCE_1.Aud_EmpFK" type="java.lang.Integer"></field>
+        <field id="TBL_TMX_AUDIENCE_1.Aud_LstUpd" type="java.sql.Timestamp"></field>
+        <field id="TBL_TMX_AUDIENCE_1.Aud_UsrName" type="java.lang.String"></field>
+        <field id="TBL_TMX_AUDIENCE_1.Aud_Lck" type="java.lang.Integer"></field>
+        <field id="TBL_TMX_AUDIENCE_1.Aud_IsArchived" type="java.lang.Integer"></field>
+        <field id="TBL_TMX_AUDIENCE_1.RowVersionId" type="java.sql.Timestamp"></field>
+        <field id="TBL_TMX_AUDIENCE_1.AudienceType" type="java.lang.Short"></field>
+        <field id="TBL_TMX_AUDIENCE_1.Aud_Code" type="java.lang.String"></field>
+        <field id="TBL_TMX_AUDIENCE_1.Aud_ForReporting" type="java.lang.Integer"></field>
+        <field id="TBL_TMX_AUDIENCE_1.nRowVersionID" type="java.math.BigDecimal"></field>
+        <field id="TBL_TMX_AUDIENCE_1.iRowVersionID" type="java.lang.Long"></field>
+        <field id="CFR_TMX_RULESETRULE.Tbl_Pk" type="java.lang.Integer"></field>
+        <field id="CFR_TMX_RULESETRULE.LOGACTION" type="java.lang.String"></field>
+        <field id="CFR_TMX_RULESETRULE.LOGACTIONBY" type="java.lang.String"></field>
+        <field id="CFR_TMX_RULESETRULE.LOGACTIONTM" type="java.sql.Timestamp"></field>
+        <field id="CFR_TMX_RULESETRULE.TxnID" type="java.lang.Integer"></field>
+        <field id="CFR_TMX_RULESETRULE.RuleSetRule_RuleFK" type="java.lang.Integer"></field>
+        <field id="CFR_TMX_RULESETRULE.RuleSetRule_RuleSetFK" type="java.lang.Integer"></field>
+        <field id="CFR_TMX_RULESETRULE.RuleSetRule_LstUpd" type="java.sql.Timestamp"></field>
+        <field id="CFR_TMX_RULESETRULE.RuleSetRule_UsrName" type="java.lang.String"></field>
+        <field id="CFR_TMX_RULESETRULE.RuleSetRule_Lck" type="java.lang.Integer"></field>
+        <field id="CFR_TMX_RULESETRULE.RowVersionId" type="java.sql.Timestamp"></field>
+        <field id="TBL_TMX_RULE.Rule_PK" type="java.lang.Integer"></field>
+        <field id="TBL_TMX_RULE.Rule_RuleDefFK" type="java.lang.Integer"></field>
+        <field id="TBL_TMX_RULE.Rule_Name" type="java.lang.String"></field>
+        <field id="TBL_TMX_RULE.Rule_UsrCount" type="java.lang.Integer"></field>
+        <field id="TBL_TMX_RULE.Rule_ObjCount" type="java.lang.Integer"></field>
+        <field id="TBL_TMX_RULE.Rule_LstUpd" type="java.sql.Timestamp"></field>
+        <field id="TBL_TMX_RULE.Rule_UsrName" type="java.lang.String"></field>
+        <field id="TBL_TMX_RULE.Rule_Lck" type="java.lang.Integer"></field>
+        <field id="TBL_TMX_RULE.RowVersionId" type="java.sql.Timestamp"></field>
+      </fieldList>
+      <joinInfo alias="CFR_TMX_RULESETAUD" referenceId="CFR_TMX_RULESETAUD"></joinInfo>
+      <joinList>
+        <join expr="CFR_TMX_RULESETAUD.RuleSetAudience_AudienceFK == TBL_TMX_AUDIENCE_1.Aud_PK" left="CFR_TMX_RULESETAUD" right="TBL_TMX_AUDIENCE_1" type="inner" weight="1"></join>
+        <join expr="CFR_TMX_RULESETAUD.RuleSetAudience_RuleSetFK == CFR_TMX_RULESETRULE.RuleSetRule_RuleSetFK" left="CFR_TMX_RULESETAUD" right="CFR_TMX_RULESETRULE" type="inner" weight="1"></join>
+        <join expr="CFR_TMX_RULESETRULE.RuleSetRule_RuleFK == TBL_TMX_RULE.Rule_PK" left="CFR_TMX_RULESETRULE" right="TBL_TMX_RULE" type="inner" weight="1"></join>
+      </joinList>
+      <joinOptions></joinOptions>
+      <tableRefList>
+        <tableRef alwaysIncludeTable="false" tableAlias="CFR_TMX_RULESETRULE" tableId="CFR_TMX_RULESETRULE"></tableRef>
+        <tableRef alwaysIncludeTable="false" tableAlias="TBL_TMX_AUDIENCE_1" tableId="TBL_TMX_AUDIENCE_1"></tableRef>
+        <tableRef alwaysIncludeTable="false" tableAlias="CFR_TMX_RULESETAUD" tableId="CFR_TMX_RULESETAUD"></tableRef>
+        <tableRef alwaysIncludeTable="false" tableAlias="TBL_TMX_RULE" tableId="TBL_TMX_RULE"></tableRef>
+      </tableRefList>
+    </jdbcTable>
+  </resources>
+</schema>
