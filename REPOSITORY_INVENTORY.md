@@ -69,8 +69,8 @@ All runners load connection values from the ignored local `.env`. Required keys 
 
 | File | Purpose | Primary sources | Status / caution |
 |---|---|---|---|
-| `gilead_lms_security_role_access_audit.sql` | Original role-assignment access lifecycle report | `PERSONDOMAIN`, `CFR_PERSONDOMAIN`, roles, organizations, users | Superseded by the v2 query; retain as investigation history |
-| `gilead_lms_security_role_access_audit_v2.sql` | Refined current-role and audited grant/revoke/reinstate report | Same role/domain/audit sources | Preferred Gilead audit query; internal security content implies private repository |
+| `lms_security_role_access_audit.sql` | Original role-assignment access lifecycle report | `PERSONDOMAIN`, `CFR_PERSONDOMAIN`, roles, organizations, users | Superseded by the v2 query; retain as investigation history |
+| `lms_security_role_access_audit_v2.sql` | Refined current-role and audited grant/revoke/reinstate report | Same role/domain/audit sources | Preferred role-access audit query |
 | `promotion_journey_cohort_analysis.sql` | Builds a reproducible 25-person promotion and early-training cohort | Current/audited person relations, person profile, attempts | Analytical sample; review output/privacy assumptions before reuse |
 | `weekly_leavers_by_department_2026_to_date.sql` | Counts distinct people with `Person.EndDate` by ISO week and department | `Person`, `PersonOptional1` | Current reusable report; starts at 2026-01-01 and runs through database current date |
 

@@ -3,7 +3,7 @@ Purpose
 -------
 Report SumTotal Learn security-role access for the active internal population.
 
-This answers the Gilead request as a role-assignment audit, not as a
+This answers the access-review request as a role-assignment audit, not as a
 study-specific access report. SumTotal roles are assigned by domain; inherited
 domain copies of the listed Global roles are mapped back to their Global base
 role so they are not missed.
