@@ -12,7 +12,7 @@ This repository is a working SumTotal Learn EFDB query library. It combines:
 - tenant-specific join rules and investigation guidance; and
 - case-specific SQL retained as reproducible evidence.
 
-The publication branch is maintained as a PII-free source library for the private `JohnHoffer777/sumtotal-efdb-queries` repository. Source or reference files that contain real-person data are retained only as ignored local `*-check*` files until they are obfuscated or otherwise approved.
+The publication branch is maintained as a PII-free source library for `JohnHoffer777/sumtotal-efdb-queries`. The GitHub repository was public when verified on 2026-08-28, so every pushed file must be treated as publicly accessible. Source or reference files that contain real-person data are retained only as ignored local `*-check*` files until they are obfuscated or otherwise approved.
 
 ## Inventory summary
 
@@ -152,7 +152,7 @@ Do not commit:
 
 ### Publication rules
 
-1. Keep the `sumtotal-efdb-queries` repository private unless a separate publication review approves broader access.
+1. Treat every push to `sumtotal-efdb-queries` as a public publication and run the PII/content review first.
 2. Never commit report extracts or source files containing actual names, email addresses, employee numbers, person keys, or equivalent identifiers.
 3. Rename locally useful PII-bearing files with `-check` before the extension; `.gitignore` keeps them outside Git.
 4. Obfuscate a quarantined file only after confirming which structure and examples remain useful.
